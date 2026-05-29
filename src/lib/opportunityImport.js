@@ -47,11 +47,35 @@ export function buildKeywordOpportunity(hit) {
     fundingPurpose: inferFundingPurpose(combined),
     requiredDocuments: inferRequiredDocuments(combined),
     summary: snippet || "Public funding source discovered online. Review the source page for details.",
+    sourceExcerpt: snippet || "No source excerpt captured.",
+    eligibilityCriteria: inferEligibilityCriteria(combined),
+    applicationProcess: inferApplicationProcess(combined),
     givingHistory: [],
     signals: inferSignals(combined),
     sourceUrl: hit.url,
     evidenceConfidence: hit.url ? "Medium" : "Low",
     retrievedAt: new Date().toISOString()
+  });
+}
+
+export function enrichOpportunityFromPage(opportunity, html) {
+  const text = stripHtmlNoise(html);
+  const combined = `${opportunity.name} ${opportunity.summary} ${text}`.toLowerCase();
+  const deadline = extractDeadline(text) || opportunity.deadline;
+
+  return withDefaults({
+    ...opportunity,
+    deadline,
+    amount: opportunity.amount === "Amount not listed" ? extractAmount(text) : opportunity.amount,
+    causeAreas: mergeUnique(opportunity.causeAreas, inferCauseAreas(combined)),
+    beneficiaries: mergeUnique(opportunity.beneficiaries, inferBeneficiaries(combined)),
+    applicantTypes: mergeUnique(opportunity.applicantTypes, inferApplicantTypes(combined)),
+    fundingPurpose: mergeUnique(opportunity.fundingPurpose, inferFundingPurpose(combined)),
+    requiredDocuments: mergeUnique(opportunity.requiredDocuments, inferRequiredDocuments(combined)),
+    eligibilityCriteria: mergeUnique(opportunity.eligibilityCriteria, inferEligibilityCriteria(combined)),
+    applicationProcess: mergeUnique(opportunity.applicationProcess, inferApplicationProcess(combined)),
+    sourceExcerpt: bestExcerpt(text, opportunity.name),
+    evidenceConfidence: text.length > 500 ? "High" : opportunity.evidenceConfidence
   });
 }
 
@@ -118,7 +142,14 @@ function withDefaults(item) {
     requiredDocuments: item.requiredDocuments?.length
       ? item.requiredDocuments
       : ["grant guidelines", "project budget", "organisation details"],
+    eligibilityCriteria: item.eligibilityCriteria?.length
+      ? item.eligibilityCriteria
+      : inferEligibilityCriteria(`${item.name || ""} ${item.summary || ""}`.toLowerCase()),
+    applicationProcess: item.applicationProcess?.length
+      ? item.applicationProcess
+      : inferApplicationProcess(`${item.name || ""} ${item.summary || ""}`.toLowerCase()),
     summary: item.summary || "Review source page for opportunity details.",
+    sourceExcerpt: item.sourceExcerpt || item.summary || "Review source page for opportunity details.",
     givingHistory: item.givingHistory || [],
     signals: item.signals?.length ? item.signals : ["Online source retrieved"],
     sourceUrl: item.sourceUrl || "",
@@ -152,7 +183,7 @@ function decodeText(value) {
 }
 
 function extractDeadline(value) {
-  const match = value.match(/(?:Closing|closes|close date)[:\s]*(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})/i);
+  const match = value.match(/(?:Applications\s+close|Closing|closes|close date)[:\s]*(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})/i);
   if (!match) return "";
   const month = MONTHS[match[2].toLowerCase()];
   if (!month) return "";
@@ -247,6 +278,26 @@ function inferRequiredDocuments(text) {
   return [...new Set(docs)];
 }
 
+function inferEligibilityCriteria(text) {
+  const criteria = [];
+  if (/not-for-profit|not for profit|nfp/.test(text)) criteria.push("Open to not-for-profit organisations.");
+  if (/charit|acnc/.test(text)) criteria.push("Charity or ACNC registration may be required.");
+  if (/dgr/.test(text)) criteria.push("DGR status may be required.");
+  if (/nsw|new south wales|western sydney/.test(text)) criteria.push("NSW or local service delivery may be relevant.");
+  if (/women|children|domestic violence|family violence|housing|refuge/.test(text)) {
+    criteria.push("Program focus should align with women, children, housing, refuge, or DFV support.");
+  }
+  return criteria.length ? criteria : ["Eligibility not fully extracted; verify on source page."];
+}
+
+function inferApplicationProcess(text) {
+  const steps = [];
+  if (/apply|application|submit/.test(text)) steps.push("Review the source page and apply through the funder's listed process.");
+  if (/guideline|criteria/.test(text)) steps.push("Read grant guidelines and confirm eligibility criteria before drafting.");
+  if (/deadline|closing|closes/.test(text)) steps.push("Confirm the closing date on the source page before prioritising.");
+  return steps.length ? steps : ["Open the source page to confirm application steps."];
+}
+
 function inferSignals(text) {
   const signals = ["Online source retrieved"];
   if (/open|closing|deadline/.test(text)) signals.push("Open round signal");
@@ -257,6 +308,17 @@ function inferSignals(text) {
 
 function firstSentence(value) {
   return decodeText(value).split(/(?<=[.!?])\s+/)[0].slice(0, 240);
+}
+
+function bestExcerpt(text, title) {
+  const sentences = decodeText(text).split(/(?<=[.!?])\s+/).filter((sentence) => sentence.length > 40);
+  const lowerTitle = title.toLowerCase().split(/\s+/).filter((word) => word.length > 4);
+  const matched = sentences.find((sentence) => lowerTitle.some((word) => sentence.toLowerCase().includes(word)));
+  return (matched || sentences[0] || decodeText(text)).slice(0, 500);
+}
+
+function mergeUnique(first = [], second = []) {
+  return [...new Set([...(first || []), ...(second || [])].filter(Boolean))];
 }
 
 function slugify(value) {

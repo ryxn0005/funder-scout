@@ -158,11 +158,21 @@ function renderDetail(item, assessment) {
       <div><dt>Deadline</dt><dd>${formatDate(item.deadline)}</dd></div>
       <div><dt>Eligibility</dt><dd>${assessment.eligibility}</dd></div>
       <div><dt>Documents</dt><dd>${item.requiredDocuments.join(", ")}</dd></div>
+      <div><dt>Focus areas</dt><dd>${item.causeAreas.join(", ")}</dd></div>
+      <div><dt>Beneficiaries</dt><dd>${item.beneficiaries.join(", ")}</dd></div>
+      <div><dt>Location</dt><dd>${item.location.join(", ")}</dd></div>
+      <div><dt>Purpose</dt><dd>${item.fundingPurpose.join(", ")}</dd></div>
     </dl>
     <button class="secondary" data-action="explain">Explain score</button>
     <section>
       <h3>Recommendation</h3>
       <p>${assessment.recommendation}</p>
+      <h3>Eligibility criteria found</h3>
+      <ul>${(item.eligibilityCriteria || ["Verify eligibility on source page."]).map((criterion) => `<li>${criterion}</li>`).join("")}</ul>
+      <h3>Application process</h3>
+      <ul>${(item.applicationProcess || ["Open source page to confirm application steps."]).map((step) => `<li>${step}</li>`).join("")}</ul>
+      <h3>Source excerpt</h3>
+      <p>${item.sourceExcerpt || item.summary}</p>
       <h3>Giving history</h3>
       ${item.givingHistory.length ? item.givingHistory.map((row) => `<p>${row.year}: ${row.recipient}, ${row.amount}, ${row.cause}</p>`).join("") : "<p>No giving history found in seeded demo data.</p>"}
       <h3>How to connect</h3>
@@ -203,7 +213,7 @@ function renderExplain(item, assessment) {
 }
 
 function renderReport() {
-  const rows = rankedOpportunities(opportunities);
+  const rows = rankedOpportunities(state.opportunities);
   return `
     <div class="modal-backdrop" data-action="close-report">
       <section class="modal wide" role="dialog" aria-modal="true" aria-label="Prospect report">

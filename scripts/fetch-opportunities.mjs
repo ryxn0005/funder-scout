@@ -2,6 +2,7 @@ import { writeFile, mkdir } from "node:fs/promises";
 
 import {
   buildKeywordOpportunity,
+  enrichOpportunityFromPage,
   mergeOpportunityLists,
   parseNswGrantCards
 } from "../src/lib/opportunityImport.js";
@@ -127,13 +128,29 @@ async function fetchSearchOpportunities() {
           maxResultsPerQuery
         });
 
-  return hits.map((hit) =>
+  const opportunities = hits.map((hit) =>
     buildKeywordOpportunity({
       title: hit.title,
       url: hit.url,
       snippet: hit.snippet
     })
   );
+
+  return Promise.all(opportunities.map(hydrateOpportunity));
+}
+
+async function hydrateOpportunity(opportunity) {
+  try {
+    const response = await fetch(opportunity.sourceUrl, {
+      headers: {
+        "user-agent": "FunderScoutHackathon/0.1 (+human verification required)"
+      }
+    });
+    if (!response.ok) return opportunity;
+    return enrichOpportunityFromPage(opportunity, await response.text());
+  } catch {
+    return opportunity;
+  }
 }
 
 function shouldRunRealSearch() {

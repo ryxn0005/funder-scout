@@ -175,6 +175,9 @@ export function normalizeImportedOpportunities(imported = []) {
       ...item,
       givingHistory: item.givingHistory || [],
       signals: item.signals || ["Online source retrieved"],
+      eligibilityCriteria: item.eligibilityCriteria || ["Eligibility not fully extracted; verify on source page."],
+      applicationProcess: item.applicationProcess || ["Open the source page to confirm application steps."],
+      sourceExcerpt: item.sourceExcerpt || item.summary || "Review source page for details.",
       evidenceConfidence: item.evidenceConfidence || "Medium"
     });
   }
@@ -260,6 +263,28 @@ export function buildChatAnswer(question, selectedOpportunity, allOpportunities 
       .map((item) => `- ${item.name} (${item.assessment.score}/100): ${item.assessment.summary}`)
       .join("\n");
     return `Similar high-fit opportunities:\n${similar}\n\nHuman verification required before applying.`;
+  }
+
+  const verification = `Source: ${selectedOpportunity.sourceUrl}\nHuman verification required before applying.`;
+
+  if (q.includes("amount") || q.includes("funding") || q.includes("money") || q.includes("how much")) {
+    return `Funding amount: ${selectedOpportunity.amount || "Amount not listed"}.\n${verification}`;
+  }
+
+  if (q.includes("who can apply") || q.includes("eligibility") || q.includes("eligible") || q.includes("criteria")) {
+    const criteria = selectedOpportunity.eligibilityCriteria?.length
+      ? selectedOpportunity.eligibilityCriteria.join(" ")
+      : assessment.missing.join(" ");
+    return `Eligibility: ${assessment.eligibility}.\nCriteria found: ${criteria}\nRisks: ${assessment.risks.length ? assessment.risks.join(" ") : "No obvious blocker in the current record."}\n${verification}`;
+  }
+
+  if (q.includes("apply") || q.includes("application") || q.includes("submit") || q.includes("process")) {
+    const process = selectedOpportunity.applicationProcess?.join(" ") || "Open the source page to confirm application steps.";
+    return `Application process: ${process}\nRequired documents: ${selectedOpportunity.requiredDocuments.join(", ")}.\n${verification}`;
+  }
+
+  if (q.includes("purpose") || q.includes("what is it for") || q.includes("funds") || q.includes("support")) {
+    return `Funding purpose: ${selectedOpportunity.fundingPurpose.join(", ")}.\nFocus areas: ${selectedOpportunity.causeAreas.join(", ")}.\nSource excerpt: ${selectedOpportunity.sourceExcerpt || selectedOpportunity.summary}\n${verification}`;
   }
 
   const parts = [

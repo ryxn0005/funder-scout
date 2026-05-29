@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-29T04:39:56.544Z",
+  "generatedAt": "2026-05-29T05:05:28.932Z",
   "sourceCount": 5,
   "realSearch": true,
   "note": "Generated from public online funding pages. Scraped fields are leads only and require human verification against source URLs.",
@@ -34,7 +34,14 @@
         "grant guidelines",
         "project budget"
       ],
+      "eligibilityCriteria": [
+        "Eligibility not fully extracted; verify on source page."
+      ],
+      "applicationProcess": [
+        "Open the source page to confirm application steps."
+      ],
       "summary": "​​Touring and Travel Fund - ​ Domestic Travel and International Professional Development 25/26",
+      "sourceExcerpt": "​​Touring and Travel Fund - ​ Domestic Travel and International Professional Development 25/26",
       "givingHistory": [],
       "signals": [
         "Public NSW grant listing",
@@ -43,7 +50,7 @@
       ],
       "sourceUrl": "https://www.nsw.gov.au/grants-and-funding",
       "evidenceConfidence": "High",
-      "retrievedAt": "2026-05-29T04:39:49.590Z"
+      "retrievedAt": "2026-05-29T05:05:20.217Z"
     },
     {
       "id": "nsw-quick-response-fashion-grants",
@@ -75,7 +82,14 @@
         "grant guidelines",
         "project budget"
       ],
+      "eligibilityCriteria": [
+        "NSW or local service delivery may be relevant."
+      ],
+      "applicationProcess": [
+        "Open the source page to confirm application steps."
+      ],
       "summary": "Quick Response Fashion Grants offer up to $10,000 for emerging designers, textile makers, and fashion businesses - prioritising First Nations, Western Sydney, and Regional NSW creatives.",
+      "sourceExcerpt": "Quick Response Fashion Grants offer up to $10,000 for emerging designers, textile makers, and fashion businesses - prioritising First Nations, Western Sydney, and Regional NSW creatives.",
       "givingHistory": [],
       "signals": [
         "Public NSW grant listing",
@@ -84,7 +98,7 @@
       ],
       "sourceUrl": "https://www.nsw.gov.au/grants-and-funding/quick-response-fashion-grants",
       "evidenceConfidence": "High",
-      "retrievedAt": "2026-05-29T04:39:49.591Z"
+      "retrievedAt": "2026-05-29T05:05:20.218Z"
     },
     {
       "id": "nsw-compact-social-cohesion-and-community-resilience-grants-2026",
@@ -116,7 +130,14 @@
         "grant guidelines",
         "project budget"
       ],
+      "eligibilityCriteria": [
+        "Eligibility not fully extracted; verify on source page."
+      ],
+      "applicationProcess": [
+        "Open the source page to confirm application steps."
+      ],
       "summary": "The COMPACT Social Cohesion and Community Resilience Grants supports projects responding to the Bondi terrorist attack of 14 December 2025 and supports whole-of-community recovery over the next two years.",
+      "sourceExcerpt": "The COMPACT Social Cohesion and Community Resilience Grants supports projects responding to the Bondi terrorist attack of 14 December 2025 and supports whole-of-community recovery over the next two years.",
       "givingHistory": [],
       "signals": [
         "Public NSW grant listing",
@@ -125,7 +146,7 @@
       ],
       "sourceUrl": "https://www.nsw.gov.au/grants-and-funding/compact-social-cohesion-community-resilience-grants",
       "evidenceConfidence": "High",
-      "retrievedAt": "2026-05-29T04:39:49.591Z"
+      "retrievedAt": "2026-05-29T05:05:20.219Z"
     },
     {
       "id": "nsw-innovation-fund-ctg-grant-round-1",
@@ -156,7 +177,14 @@
         "grant guidelines",
         "project budget"
       ],
+      "eligibilityCriteria": [
+        "NSW or local service delivery may be relevant."
+      ],
+      "applicationProcess": [
+        "Confirm the closing date on the source page before prioritising."
+      ],
       "summary": "The Closing the Gap (CTG) Innovation Fund is a targeted, competitive grant program established under the National Skills Agreement (NSA) Implementation Plan for Closing the Gap, agreed between the Australian Government and NSW in November 2",
+      "sourceExcerpt": "The Closing the Gap (CTG) Innovation Fund is a targeted, competitive grant program established under the National Skills Agreement (NSA) Implementation Plan for Closing the Gap, agreed between the Australian Government and NSW in November 2",
       "givingHistory": [],
       "signals": [
         "Public NSW grant listing",
@@ -165,7 +193,7 @@
       ],
       "sourceUrl": "https://www.nsw.gov.au/grants-and-funding/innovation-fund-ctg-grant-round-1",
       "evidenceConfidence": "High",
-      "retrievedAt": "2026-05-29T04:39:49.593Z"
+      "retrievedAt": "2026-05-29T05:05:20.220Z"
     },
     {
       "id": "nsw-domestic-market-travel-support-program-australian-children-s-content-summit-",
@@ -196,7 +224,14 @@
         "grant guidelines",
         "project budget"
       ],
+      "eligibilityCriteria": [
+        "Program focus should align with women, children, housing, refuge, or DFV support."
+      ],
+      "applicationProcess": [
+        "Open the source page to confirm application steps."
+      ],
       "summary": "Domestic Market Travel Support Program - Australian Children’s Content Summit 2026",
+      "sourceExcerpt": "Domestic Market Travel Support Program - Australian Children’s Content Summit 2026",
       "givingHistory": [],
       "signals": [
         "Public NSW grant listing",
@@ -205,7 +240,7 @@
       ],
       "sourceUrl": "https://www.nsw.gov.au/grants-and-funding/domestic-market-travel-support-program-australian-childrens-content-summit-2026",
       "evidenceConfidence": "High",
-      "retrievedAt": "2026-05-29T04:39:49.593Z"
+      "retrievedAt": "2026-05-29T05:05:20.220Z"
     },
     {
       "id": "nsw-domestic-market-travel-support-program-miff-37-south-select-programs",
@@ -238,7 +273,14 @@
         "grant guidelines",
         "project budget"
       ],
+      "eligibilityCriteria": [
+        "NSW or local service delivery may be relevant."
+      ],
+      "applicationProcess": [
+        "Open the source page to confirm application steps."
+      ],
       "summary": "Screen NSW will provide funding for NSW-based individuals or teams travelling to eligible screen industry markets, conventions and conferences within Australia, with the aim to attract support and finance for their projects.",
+      "sourceExcerpt": "Screen NSW will provide funding for NSW-based individuals or teams travelling to eligible screen industry markets, conventions and conferences within Australia, with the aim to attract support and finance for their projects.",
       "givingHistory": [],
       "signals": [
         "Public NSW grant listing",
@@ -247,7 +289,7 @@
       ],
       "sourceUrl": "https://www.nsw.gov.au/grants-and-funding/domestic-market-travel-support-program-miff-37%c2%basouth-select-programs",
       "evidenceConfidence": "High",
-      "retrievedAt": "2026-05-29T04:39:49.593Z"
+      "retrievedAt": "2026-05-29T05:05:20.220Z"
     },
     {
       "id": "nsw-strategic-opportunities-program-25-26",
@@ -280,7 +322,14 @@
         "grant guidelines",
         "project budget"
       ],
+      "eligibilityCriteria": [
+        "NSW or local service delivery may be relevant."
+      ],
+      "applicationProcess": [
+        "Open the source page to confirm application steps."
+      ],
       "summary": "The Strategic Opportunities Program supports innovative projects designed to strengthen the NSW screen and digital games industries.",
+      "sourceExcerpt": "The Strategic Opportunities Program supports innovative projects designed to strengthen the NSW screen and digital games industries.",
       "givingHistory": [],
       "signals": [
         "Public NSW grant listing",
@@ -289,7 +338,7 @@
       ],
       "sourceUrl": "https://www.nsw.gov.au/grants-and-funding/strategic-opportunities-program-25/26",
       "evidenceConfidence": "High",
-      "retrievedAt": "2026-05-29T04:39:49.593Z"
+      "retrievedAt": "2026-05-29T05:05:20.220Z"
     },
     {
       "id": "nsw-resilient-homes-program-central-west",
@@ -322,7 +371,14 @@
         "grant guidelines",
         "project budget"
       ],
+      "eligibilityCriteria": [
+        "Eligibility not fully extracted; verify on source page."
+      ],
+      "applicationProcess": [
+        "Open the source page to confirm application steps."
+      ],
       "summary": "To support eligible homeowners within the Central West LGA&#x27;s of Cabonne, Forbes, Parkes and Lachlan following the 2022 Severe Weather Flooding Event.",
+      "sourceExcerpt": "To support eligible homeowners within the Central West LGA&#x27;s of Cabonne, Forbes, Parkes and Lachlan following the 2022 Severe Weather Flooding Event.",
       "givingHistory": [],
       "signals": [
         "Public NSW grant listing",
@@ -331,7 +387,7 @@
       ],
       "sourceUrl": "https://www.nsw.gov.au/grants-and-funding/resilient-homes-program-central-west",
       "evidenceConfidence": "High",
-      "retrievedAt": "2026-05-29T04:39:49.593Z"
+      "retrievedAt": "2026-05-29T05:05:20.221Z"
     },
     {
       "id": "nsw-nsw-tech-savvy-seniors-grant-program-2026-27",
@@ -362,7 +418,14 @@
         "grant guidelines",
         "project budget"
       ],
+      "eligibilityCriteria": [
+        "NSW or local service delivery may be relevant."
+      ],
+      "applicationProcess": [
+        "Review the source page and apply through the funder's listed process."
+      ],
       "summary": "The Tech Savvy Seniors (TSS) program provides older people in NSW with access to low-cost digital literacy training at all levels on the use of computers, tablets, smartphones, and online applications and cyber safety.",
+      "sourceExcerpt": "The Tech Savvy Seniors (TSS) program provides older people in NSW with access to low-cost digital literacy training at all levels on the use of computers, tablets, smartphones, and online applications and cyber safety.",
       "givingHistory": [],
       "signals": [
         "Public NSW grant listing",
@@ -371,7 +434,7 @@
       ],
       "sourceUrl": "https://www.nsw.gov.au/grants-and-funding/nsw-tech-savvy-seniors-grant-program-2026/27",
       "evidenceConfidence": "High",
-      "retrievedAt": "2026-05-29T04:39:49.593Z"
+      "retrievedAt": "2026-05-29T05:05:20.221Z"
     },
     {
       "id": "philanthropy-australia-www-philanthropy-org-au",
@@ -402,14 +465,21 @@
         "grant guidelines",
         "project budget"
       ],
+      "eligibilityCriteria": [
+        "Eligibility not fully extracted; verify on source page."
+      ],
+      "applicationProcess": [
+        "Open the source page to confirm application steps."
+      ],
       "summary": "Strengthening giving for a more generous, just and sustainable future.",
+      "sourceExcerpt": "Strengthening giving for a more generous, just and sustainable future.",
       "givingHistory": [],
       "signals": [
         "Online source retrieved"
       ],
       "sourceUrl": "https://www.philanthropy.org.au/",
       "evidenceConfidence": "Medium",
-      "retrievedAt": "2026-05-29T04:39:49.856Z"
+      "retrievedAt": "2026-05-29T05:05:20.408Z"
     },
     {
       "id": "australia-domestic-family-violence-print-or-fill-out-now-duckduckgo-com-y-js-ad-",
@@ -439,15 +509,67 @@
         "grant guidelines",
         "project budget"
       ],
-      "summary": "Web-based PDF Form Filler. Edit, Sign and Save AU Risk Assessment Form. No Paper. No Software Installation. On Any Device & OS. Give it a Try!",
+      "eligibilityCriteria": [
+        "Program focus should align with women, children, housing, refuge, or DFV support."
+      ],
+      "applicationProcess": [
+        "Open the source page to confirm application steps."
+      ],
+      "summary": "Web-based PDF Form Filler. Edit, Sign and Save AU Risk Assessment Form. signNow allows users to Edit, Sign, Fill & Share all type of documents online. Try Out!",
+      "sourceExcerpt": "Web-based PDF Form Filler. Edit, Sign and Save AU Risk Assessment Form. signNow allows users to Edit, Sign, Fill & Share all type of documents online. Try Out!",
       "givingHistory": [],
       "signals": [
         "Online source retrieved",
         "Mary's House mission signal"
       ],
-      "sourceUrl": "https://duckduckgo.com/y.js?ad_domain=signnow.com&ad_provider=bingv7aa&ad_type=txad&click_metadata=f0ajDIcSsSTBF0T_OhZFe543Iq1vwjjWYsGqEaKiBblflixhWw7-ToLlR3594GoJ_cOjDZFxqMxta2FoNAVarxt4rAp8j9xGdkYew316taRaQdS14AgKEmS47XWJxlnOwIVw_2UFeVFD7njU8FNR6of9lUBrLb4XldTcgFQweRQ.pFXRulattJ6salzuKhxWXw&rut=c8f8f332b235bde97ce69caf0db14efca9b026c2709d27b084830b25f326d5af&u3=https://www.bing.com/aclick?ld=e8vVDuMmGc95-G4xGn7oBbvzVUCUx0rX-mYn0OVU9musatre32W48ZEbN9-V9Udf9IVjXNkCnsN01ejT-FzCC6tCOK6AIu9uc1dNUTws14cWT5cluUw-4zFtcXfNdAcHP7Z9bp2x9PGXrIJy78_tqlY0GiRMkYtGoWzC18Lp-dqu7FEc7amVqQK8us7M9KNTow_bgLd_ZlUg0qmfU0M9j0rZxXZqc&u=aHR0cHMlM2ElMmYlMmZ3d3cuc2lnbm5vdy5jb20lMmZmaWxsLWFuZC1zaWduLXBkZi1mb3JtJTJmMjg5MTI3LWRvbWVzdGljLXZpb2xlbmNlLXByaW50YWJsZS1tYXRlcmlhbHMlM2Zzc3Rfc3JjJTNkYmluZyUyNnNzdF9tZG0lM2RjcGMlMjZzc3RfY21wZ24lM2Q0MzAwNzY1OTQlMjZzc3RfdHJtJTNkYXVzdHJhbGlhJTI1MjBkb21lc3RpYyUyNTIwZmFtaWx5JTI1MjB2aW9sZW5jZSUyNnNzdF9jbnRudCUzZCU3Y2NtcGduJTNhNDMwMDc2NTk0JTdjZ3JwJTNhMTM1ODk5ODkzMTU5MjM2MiU3Y2NydHYlM2E4NDkzNzg0MDY0MzY1NiU3Y3RyZ3QlM2Frd2QtODQ5Mzg2MTQ0MzI0NjYlM2Fsb2MtOSU3Y210JTNhcCU3Y2NsY2tfZG50ZnIlM2FmNTc4ODUwMGFkZDgxOGQ2NDVkM2VmMTliNTRlZWUzMSU3YyUyNm1zY2xraWQlM2RmNTc4ODUwMGFkZDgxOGQ2NDVkM2VmMTliNTRlZWUzMQ&rlid=f5788500add818d645d3ef19b54eee31&vqd=4-307788543211516016075633019758529204581&iurl={1}IG=25FEF19666ED4287BABD52F3F7190493&CID=329D9EC7BC9F6723298F89AFBD416686&ID=DevEx,5038.1",
+      "sourceUrl": "https://duckduckgo.com/y.js?ad_domain=signnow.com&ad_provider=bingv7aa&ad_type=txad&click_metadata=dKWTdWgyCyn7k66VHV8UtbEkAsPYFuKLy676rImFrf70siMiFDyXqAxOTl-1fCBDJASyY0Ad-lubt5LIH8tPBpTTQoOgusZrZ-i5LSkLff4ra9hSkifB8iZ8TG6gMbsR4Sg3A-spkRiXvB0NDYQSYbgi0wX9yRu3eU0PLLduPvk.3ZyIVNgls9mpYexZDSyXMQ&rut=ecde0cc98a119d47dbc792c6846638248e49cbc0775d62439ce0b344316bbf14&u3=https://www.bing.com/aclick?ld=e8SyHWa_qbu8QyVz3mlv9T6DVUCUyJM0Vk-XNMlemGZ4FfVvAlNqow1NfShkeS1gYCTz8GBMAZyIbFrYNXAJLf_e_RfbtB5r41KD4yXJcJMkREsD8bkKm7uEBCeIYDQ8KT25eJdMIiXZb6xfRagvDNTVfgPcFOlfOm2TyQ4-ZNEv0VlD3hbGskJQgRWu7H2KM7fMsJC5T8HjFyCPmdwR4nVLZmkRs&u=aHR0cHMlM2ElMmYlMmZ3d3cuc2lnbm5vdy5jb20lMmZmaWxsLWFuZC1zaWduLXBkZi1mb3JtJTJmMjg5MTI3LWRvbWVzdGljLXZpb2xlbmNlLXByaW50YWJsZS1tYXRlcmlhbHMlM2Zzc3Rfc3JjJTNkYmluZyUyNnNzdF9tZG0lM2RjcGMlMjZzc3RfY21wZ24lM2Q0MzAwNzY1OTQlMjZzc3RfdHJtJTNkYXVzdHJhbGlhJTI1MjBkb21lc3RpYyUyNTIwZmFtaWx5JTI1MjB2aW9sZW5jZSUyNnNzdF9jbnRudCUzZCU3Y2NtcGduJTNhNDMwMDc2NTk0JTdjZ3JwJTNhMTM1ODk5ODkzMTU5MjM2MiU3Y2NydHYlM2E4NDkzNzg0MDY0MzY1NiU3Y3RyZ3QlM2Frd2QtODQ5Mzg2MTQ0MzI0NjYlM2Fsb2MtOSU3Y210JTNhcCU3Y2NsY2tfZG50ZnIlM2E0MTAzZDJiNDQ0YTcxMGQ1ZThmOWI4YWQ1YTM3Y2M5ZiU3YyUyNm1zY2xraWQlM2Q0MTAzZDJiNDQ0YTcxMGQ1ZThmOWI4YWQ1YTM3Y2M5Zg&rlid=4103d2b444a710d5e8f9b8ad5a37cc9f&vqd=4-26031925091210101676751894532398024153&iurl={1}IG=3619DA2BAA4E4117ACB8DD7DE065AF99&CID=0A84618215B966AB151676EA146767CB&ID=DevEx,5038.1",
       "evidenceConfidence": "Medium",
-      "retrievedAt": "2026-05-29T04:39:56.542Z"
+      "retrievedAt": "2026-05-29T05:05:27.349Z"
+    },
+    {
+      "id": "grants-of-australia-natural-toothpaste-duckduckgo-com-y-js-ad-domain-aussiehealt",
+      "name": "Grants of Australia - Natural Toothpaste",
+      "funder": "duckduckgo.com",
+      "type": "grant",
+      "amount": "Amount not listed",
+      "deadline": "2026-12-31",
+      "location": [
+        "Australia"
+      ],
+      "causeAreas": [
+        "health and wellbeing"
+      ],
+      "beneficiaries": [
+        "women",
+        "children",
+        "families"
+      ],
+      "applicantTypes": [
+        "not-for-profit",
+        "registered charity"
+      ],
+      "fundingPurpose": [
+        "program delivery"
+      ],
+      "requiredDocuments": [
+        "grant guidelines",
+        "project budget"
+      ],
+      "eligibilityCriteria": [
+        "Eligibility not fully extracted; verify on source page."
+      ],
+      "applicationProcess": [
+        "Open the source page to confirm application steps."
+      ],
+      "summary": "Shop Our Range of Grant of Australia Teethbrushes & Save at Aussie Health Products. Buy Online Now!",
+      "sourceExcerpt": "Shop Our Range of Grant of Australia Teethbrushes & Save at Aussie Health Products. Buy Online Now!",
+      "givingHistory": [],
+      "signals": [
+        "Online source retrieved"
+      ],
+      "sourceUrl": "https://duckduckgo.com/y.js?ad_domain=aussiehealthproducts.com.au&ad_provider=bingv7aa&ad_type=txad&click_metadata=QzjbRrPbLWBtItFg0SfuJJX7MuMYEIm-leGOWKKrJf2TKSo2hdhkxieMM4TaGuge83ci6m87rXBY6mMr2HYvWGb9smFlNe2radm5IMZEs0veSZ50_U9QYRghH4ZwFH8AapEtQHL5hkwtrBOiWc6ACylx5wP2u8t3Uuoxrw4GI9g.T6x-tUejTIeR6d-S1vX-wA&rut=700aaf035cb967ef8a983d5084b78860a5040f3f9c4efe0b02a4472debf6c14e&u3=https://www.bing.com/aclick?ld=e81f5oQZ9MJsQpfo6WhfHJhTVUCUzzS6xnhrK2cpyB8zp2UOGEM619t5z8xOykNy7pLWx91OVzBZJl6EPnzizBRPuvs0anhTJaKXxQ_wyRzJCiqYgwEmLwofw2utDaJEwjT_YeaBHo3QCH__ISGYJRoLplNnAa0L7enxV-a2rwcdqTEPDUvNRc_aiF-Tf6_ybp7ib_-jIMoJrkmbQA0VYkP9UP8sI&u=aHR0cHMlM2ElMmYlMmZ3d3cuYXVzc2llaGVhbHRocHJvZHVjdHMuY29tLmF1JTJmZ3JhbnRzLnBocCUzZm1zY2xraWQlM2RkMTM0ZmZkNzNmMDUxZDVjNzVlZTk1Y2UyMTk1OTQ4YyUyNnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9jYW1wYWlnbiUzZEJyYW5kcyUyNTIwKFRhcmdldCUyNTIwQ1BBKSUyNnV0bV90ZXJtJTNkZ3JhbnRzJTI1MjBvZiUyNTIwYXVzdHJhbGlhJTI2dXRtX2NvbnRlbnQlM2RHcmFudHM&rlid=d134ffd73f051d5c75ee95ce2195948c&vqd=4-74598899805076449539983082846451881121&iurl={1}IG=3619DA2BAA4E4117ACB8DD7DE065AF99&CID=0A84618215B966AB151676EA146767CB&ID=DevEx,5042.1",
+      "evidenceConfidence": "Medium",
+      "retrievedAt": "2026-05-29T05:05:27.350Z"
     },
     {
       "id": "grantconnect-homepage-grantconnect-www-grants-gov-au",
@@ -478,14 +600,21 @@
         "grant guidelines",
         "project budget"
       ],
+      "eligibilityCriteria": [
+        "Eligibility not fully extracted; verify on source page."
+      ],
+      "applicationProcess": [
+        "Open the source page to confirm application steps."
+      ],
       "summary": "GrantConnect provides centralised publication of forecast and current Australian Government grant opportunities and grants awarded. For more information visit GrantConnect Help and Information Centre.",
+      "sourceExcerpt": "GrantConnect provides centralised publication of forecast and current Australian Government grant opportunities and grants awarded. For more information visit GrantConnect Help and Information Centre.",
       "givingHistory": [],
       "signals": [
         "Online source retrieved"
       ],
       "sourceUrl": "https://www.grants.gov.au/",
       "evidenceConfidence": "Medium",
-      "retrievedAt": "2026-05-29T04:39:56.543Z"
+      "retrievedAt": "2026-05-29T05:05:27.350Z"
     },
     {
       "id": "current-grant-opportunity-list-grantconnect-www-grants-gov-au-go-list",
@@ -516,7 +645,15 @@
         "grant guidelines",
         "project budget"
       ],
+      "eligibilityCriteria": [
+        "Eligibility not fully extracted; verify on source page."
+      ],
+      "applicationProcess": [
+        "Review the source page and apply through the funder's listed process.",
+        "Confirm the closing date on the source page before prioritising."
+      ],
       "summary": "The Current Grant Opportunity List contains all current Grant Opportunities (GOs) open for application. GOs are sorted by default with those closing soonest at the top, and those that are ongoing at the end of the list.",
+      "sourceExcerpt": "The Current Grant Opportunity List contains all current Grant Opportunities (GOs) open for application. GOs are sorted by default with those closing soonest at the top, and those that are ongoing at the end of the list.",
       "givingHistory": [],
       "signals": [
         "Online source retrieved",
@@ -524,7 +661,7 @@
       ],
       "sourceUrl": "https://www.grants.gov.au/Go/List",
       "evidenceConfidence": "Medium",
-      "retrievedAt": "2026-05-29T04:39:56.543Z"
+      "retrievedAt": "2026-05-29T05:05:27.350Z"
     },
     {
       "id": "grant-award-view-ga257407-v3-grantconnect-www-grants-gov-au-ga-show-9eaa3e87-842",
@@ -557,7 +694,14 @@
         "grant guidelines",
         "project budget"
       ],
+      "eligibilityCriteria": [
+        "Program focus should align with women, children, housing, refuge, or DFV support."
+      ],
+      "applicationProcess": [
+        "Open the source page to confirm application steps."
+      ],
       "summary": "Specialised Family Violence Services 2019-2022 under the Fourth Action Plan of the National Plan to Reduce Violence against Women and their Children 2010-2022",
+      "sourceExcerpt": "Specialised Family Violence Services 2019-2022 under the Fourth Action Plan of the National Plan to Reduce Violence against Women and their Children 2010-2022",
       "givingHistory": [],
       "signals": [
         "Online source retrieved",
@@ -565,26 +709,25 @@
       ],
       "sourceUrl": "https://www.grants.gov.au/Ga/Show/9eaa3e87-8425-4069-a70a-d72ad8979fe8",
       "evidenceConfidence": "Medium",
-      "retrievedAt": "2026-05-29T04:39:56.543Z"
+      "retrievedAt": "2026-05-29T05:05:27.350Z"
     },
     {
-      "id": "forecast-opportunity-view-p5977-grantconnect-www-grants-gov-au-fo-show-fouuid-62",
-      "name": "Forecast Opportunity View - P5977: GrantConnect",
+      "id": "pdf-specialised-family-violence-services-grant-opportunity-guidelines-www-commun",
+      "name": "PDF Specialised Family Violence Services Grant Opportunity Guidelines",
       "funder": "Australian Government",
       "type": "grant",
-      "amount": "Amount not listed",
+      "amount": "$2",
       "deadline": "2026-12-31",
       "location": [
         "Australia"
       ],
       "causeAreas": [
-        "crisis accommodation",
-        "housing",
-        "health and wellbeing"
+        "domestic and family violence",
+        "women's safety"
       ],
       "beneficiaries": [
-        "women",
-        "children"
+        "children",
+        "families"
       ],
       "applicantTypes": [
         "not-for-profit",
@@ -592,22 +735,30 @@
       ],
       "fundingPurpose": [
         "frontline service delivery",
-        "community outreach",
-        "crisis support"
+        "community outreach"
       ],
       "requiredDocuments": [
         "grant guidelines",
-        "project budget"
+        "project budget",
+        "DGR evidence"
       ],
-      "summary": "The grant opportunity will fund Primary Health Networks (PHNs) to pilot a place-based support model by establishing outreach care teams, to provide health care in crisis, temporary accommodation, and services to support women , children and young people experiencing FDSV.",
+      "eligibilityCriteria": [
+        "Program focus should align with women, children, housing, refuge, or DFV support.",
+        "DGR status may be required."
+      ],
+      "applicationProcess": [
+        "Read grant guidelines and confirm eligibility criteria before drafting."
+      ],
+      "summary": "Specialised Family Violence Services deliver a whole of family approach to support those affected by family and domestic violence , including children who have experienced or witnessed family or domestic violence .",
+      "sourceExcerpt": "%PDF-1.5 %���� 1 0 obj >>> endobj 2 0 obj > endobj 3 0 obj >/ExtGState>/XObject>/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/Annots[ 12 0 R] /MediaBox[ 0 0 595.32 842.04] /Contents 4 0 R/Group>/Tabs/S/StructParents 0>> endobj 4 0 obj > stream x��[[oܶ\u0012~7���G�8K�7� ��v��@���8}H���嵀��fW�\u0003��33�Ʊ%J�V0���.Cͅ��ߐ����,n�y�~���,��]~�>�]�7�]?l�٢Xee�^�]�?����/�e\u0011�h\u0007�\u0006~���\u0003\\���&*��|5��\u0015\\��x&��E��y�k��XO�\u0014����LoO\u001dY�R���y��♊V%\u0006���o���m�_\u0015����J��Pc��>xR{\u000e�\u001f\u001b�}q�/�\u0015 �|7�m b%�A�RV!�Lc\u000fa\u0018u\u0018�Zp#\u0000�@\u0005�\u0004K�3�{H\u0012��4�i�",
       "givingHistory": [],
       "signals": [
         "Online source retrieved",
         "Mary's House mission signal"
       ],
-      "sourceUrl": "https://www.grants.gov.au/Fo/Show/?FoUuid=6254cf6c-1125-49d2-bbba-bc5c52b129de",
-      "evidenceConfidence": "Medium",
-      "retrievedAt": "2026-05-29T04:39:56.543Z"
+      "sourceUrl": "https://www.communitygrants.gov.au/sites/default/files/documents/2022-06/2305-specialised-family-violence.pdf",
+      "evidenceConfidence": "High",
+      "retrievedAt": "2026-05-29T05:05:27.350Z"
     },
     {
       "id": "pdf-specialised-family-violence-services-community-grants-www-communitygrants-go",
@@ -641,19 +792,77 @@
         "grant guidelines",
         "project budget"
       ],
+      "eligibilityCriteria": [
+        "Program focus should align with women, children, housing, refuge, or DFV support."
+      ],
+      "applicationProcess": [
+        "Open the source page to confirm application steps."
+      ],
       "summary": "On 5 March 2019, the Australian Government announced a $328 million package to reduce violence against women and children. This represents the Australian Government&#x27;s contribution to the Fourth Action Plan 2019-2022, the final plan under the National Plan to Reduce Violence against Women and their Children 2010-2022.",
+      "sourceExcerpt": "%PDF-1.5 %���� 1 0 obj >>> endobj 2 0 obj > endobj 3 0 obj >/ExtGState>/XObject>/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/Annots[ 17 0 R 25 0 R 26 0 R] /MediaBox[ 0 0 595.32 841.92] /Contents 4 0 R/Group>/Tabs/S/StructParents 0>> endobj 4 0 obj > stream x��}K�$;r��\u0002�?��֢&�&\u0001A�� �,h\u0000-\u0004-�G��qZ��1 �{��/^���}�c����\u0005�d0\u0018 \u0006#�Y�����?��o>~���?�՟��w��������������կ�����W��7��������?�ӯ�����-���o�����'�����\u001e��矮������z�Q�)>z\u000e�\u0011\u001f��۟��?z���?�ٯ��W�1k~���q\u0016|�\\������c6����:П���_��ǿ��ǯ���?����_���\u000f��\u0017",
       "givingHistory": [],
       "signals": [
         "Online source retrieved",
         "Mary's House mission signal"
       ],
       "sourceUrl": "https://www.communitygrants.gov.au/sites/default/files/documents/2022-06/2307-specialised-family-violence.pdf",
-      "evidenceConfidence": "Medium",
-      "retrievedAt": "2026-05-29T04:39:56.543Z"
+      "evidenceConfidence": "High",
+      "retrievedAt": "2026-05-29T05:05:27.350Z"
     },
     {
-      "id": "pdf-specialised-family-violence-services-grant-opportunity-guidelines-www-commun",
-      "name": "PDF Specialised Family Violence Services Grant Opportunity Guidelines",
+      "id": "pdf-safe-places-emergency-accommodation-program-community-grants-www-communitygr",
+      "name": "PDF Safe Places Emergency Accommodation Program - Community Grants",
+      "funder": "Australian Government",
+      "type": "grant",
+      "amount": "$4",
+      "deadline": "2026-12-31",
+      "location": [
+        "Australia",
+        "ACT"
+      ],
+      "causeAreas": [
+        "domestic and family violence",
+        "women's safety",
+        "crisis accommodation",
+        "housing",
+        "community services"
+      ],
+      "beneficiaries": [
+        "women",
+        "children",
+        "families"
+      ],
+      "applicantTypes": [
+        "not-for-profit",
+        "registered charity"
+      ],
+      "fundingPurpose": [
+        "crisis support"
+      ],
+      "requiredDocuments": [
+        "grant guidelines",
+        "project budget"
+      ],
+      "eligibilityCriteria": [
+        "Program focus should align with women, children, housing, refuge, or DFV support."
+      ],
+      "applicationProcess": [
+        "Open the source page to confirm application steps."
+      ],
+      "summary": "The four questions where you will need to make a statement of up 2,000 characters (around 300 to 320 words) include: a statement the proposed emergency accommodation will provide new safe places and deliver privacy, security and dignity for the women and children experiencing domestic and family violence . This can include stating what specific measures will be implemented to ensure the ...",
+      "sourceExcerpt": "%PDF-1.5 %���� 1 0 obj >>> endobj 2 0 obj > endobj 3 0 obj >/ExtGState>/XObject>/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/Annots[ 24 0 R] /MediaBox[ 0 0 595.32 842.04] /Contents 4 0 R/Group>/Tabs/S/StructParents 0>> endobj 4 0 obj > stream x��}[�-��޻\u0000����3���w\u0012\u0018\u0018�'�I\u0002 ��\u0006�0�\u0007eY�\u0000{[\u0013�\u0004�����Ev����3I\u0004H�_�X,\u0016��\"����_���~���������_|��������/������o���������\u000f��w���ß�����\u001f�������w����?���?���~��q?���[�\u001d�2�=�[��~��_������w�?��/��W��c��������므���[I��o���4 ^'�?������)��\u0007D��?}�տ|s������ׯ��Ք�߾�����\u0018",
+      "givingHistory": [],
+      "signals": [
+        "Online source retrieved",
+        "Mary's House mission signal"
+      ],
+      "sourceUrl": "https://www.communitygrants.gov.au/sites/default/files/documents/2022-06/2816-safe-places-emergency.pdf",
+      "evidenceConfidence": "High",
+      "retrievedAt": "2026-05-29T05:05:27.350Z"
+    },
+    {
+      "id": "grants-community-grants-hub-www-communitygrants-gov-au-grants",
+      "name": "Grants | Community Grants Hub",
       "funder": "Australian Government",
       "type": "grant",
       "amount": "Amount not listed",
@@ -662,11 +871,9 @@
         "Australia"
       ],
       "causeAreas": [
-        "domestic and family violence",
-        "women's safety"
+        "community services"
       ],
       "beneficiaries": [
-        "children",
         "families"
       ],
       "applicantTypes": [
@@ -681,15 +888,22 @@
         "grant guidelines",
         "project budget"
       ],
-      "summary": "Specialised Family Violence Services deliver a whole of family approach to support those affected by family and domestic violence , including children who have experienced or witnessed family or domestic violence .",
+      "eligibilityCriteria": [
+        "Eligibility not fully extracted; verify on source page."
+      ],
+      "applicationProcess": [
+        "Open the source page to confirm application steps."
+      ],
+      "summary": "The grant supports the National Peak Body to lead collaboration and consultation as a unified voice across the family, domestic and sexual violence community-controlled sector.",
+      "sourceExcerpt": "The grant supports the National Peak Body to lead collaboration and consultation as a unified voice across the family, domestic and sexual violence community-controlled sector.",
       "givingHistory": [],
       "signals": [
         "Online source retrieved",
         "Mary's House mission signal"
       ],
-      "sourceUrl": "https://www.communitygrants.gov.au/sites/default/files/documents/2022-06/2305-specialised-family-violence.pdf",
+      "sourceUrl": "https://www.communitygrants.gov.au/grants",
       "evidenceConfidence": "Medium",
-      "retrievedAt": "2026-05-29T04:39:56.543Z"
+      "retrievedAt": "2026-05-29T05:05:27.350Z"
     },
     {
       "id": "housing-australia-future-fund-crisis-and-transitional-accommodation-www-communit",
@@ -723,7 +937,14 @@
         "grant guidelines",
         "project budget"
       ],
+      "eligibilityCriteria": [
+        "Program focus should align with women, children, housing, refuge, or DFV support."
+      ],
+      "applicationProcess": [
+        "Open the source page to confirm application steps."
+      ],
       "summary": "The Crisis and Transitional Accommodation Program is a capital works program funding the building, remodelling or purchase of new or expanded crisis and transitional accommodation for women and children experiencing family and domestic violence (FDV) and older women at risk of homelessness.The Crisis and Transitional Accommodation Program forms part of the broader Housing Australia Future Fund ...",
+      "sourceExcerpt": "The Crisis and Transitional Accommodation Program is a capital works program funding the building, remodelling or purchase of new or expanded crisis and transitional accommodation for women and children experiencing family and domestic violence (FDV) and older women at risk of homelessness.The Crisis and Transitional Accommodation Program forms part of the broader Housing Australia Future Fund ...",
       "givingHistory": [],
       "signals": [
         "Online source retrieved",
@@ -731,90 +952,7 @@
       ],
       "sourceUrl": "https://www.communitygrants.gov.au/news/housing-australia",
       "evidenceConfidence": "Medium",
-      "retrievedAt": "2026-05-29T04:39:56.543Z"
-    },
-    {
-      "id": "pdf-safe-places-emergency-accommodation-program-community-grants-www-communitygr",
-      "name": "PDF Safe Places Emergency Accommodation Program - Community Grants",
-      "funder": "Australian Government",
-      "type": "grant",
-      "amount": "Amount not listed",
-      "deadline": "2026-12-31",
-      "location": [
-        "Australia",
-        "ACT"
-      ],
-      "causeAreas": [
-        "domestic and family violence",
-        "women's safety",
-        "crisis accommodation",
-        "housing",
-        "community services"
-      ],
-      "beneficiaries": [
-        "women",
-        "children",
-        "families"
-      ],
-      "applicantTypes": [
-        "not-for-profit",
-        "registered charity"
-      ],
-      "fundingPurpose": [
-        "crisis support"
-      ],
-      "requiredDocuments": [
-        "grant guidelines",
-        "project budget"
-      ],
-      "summary": "The four questions where you will need to make a statement of up 2,000 characters (around 300 to 320 words) include: a statement the proposed emergency accommodation will provide new safe places and deliver privacy, security and dignity for the women and children experiencing domestic and family violence . This can include stating what specific measures will be implemented to ensure the ...",
-      "givingHistory": [],
-      "signals": [
-        "Online source retrieved",
-        "Mary's House mission signal"
-      ],
-      "sourceUrl": "https://www.communitygrants.gov.au/sites/default/files/documents/2022-06/2816-safe-places-emergency.pdf",
-      "evidenceConfidence": "Medium",
-      "retrievedAt": "2026-05-29T04:39:56.543Z"
-    },
-    {
-      "id": "national-family-domestic-and-sexual-violence-fdsv-workforce-survey-www-community",
-      "name": "National Family, Domestic and Sexual Violence (FDSV) Workforce Survey",
-      "funder": "Australian Government",
-      "type": "grant",
-      "amount": "Amount not listed",
-      "deadline": "2026-12-31",
-      "location": [
-        "Australia"
-      ],
-      "causeAreas": [
-        "community services"
-      ],
-      "beneficiaries": [
-        "families"
-      ],
-      "applicantTypes": [
-        "not-for-profit",
-        "registered charity"
-      ],
-      "fundingPurpose": [
-        "frontline service delivery",
-        "community outreach",
-        "capacity building"
-      ],
-      "requiredDocuments": [
-        "grant guidelines",
-        "project budget"
-      ],
-      "summary": "This grant opportunity seeks an organisation to undertake a national FDSV workforce survey. To build sector capacity to support people who experience gender based violence , there needs to be an understanding of the nature, size and current capabilities of the workforce.",
-      "givingHistory": [],
-      "signals": [
-        "Online source retrieved",
-        "Mary's House mission signal"
-      ],
-      "sourceUrl": "https://www.communitygrants.gov.au/grants/fdsv-workforce-survey",
-      "evidenceConfidence": "Medium",
-      "retrievedAt": "2026-05-29T04:39:56.543Z"
+      "retrievedAt": "2026-05-29T05:05:27.350Z"
     },
     {
       "id": "the-zahra-foundation-australia-zahrafoundation-org-au",
@@ -829,22 +967,40 @@
       ],
       "causeAreas": [
         "financial wellbeing",
-        "health and wellbeing"
+        "health and wellbeing",
+        "domestic and family violence",
+        "women's safety",
+        "community services"
       ],
       "beneficiaries": [
-        "women"
+        "women",
+        "families"
       ],
       "applicantTypes": [
-        "not-for-profit"
+        "not-for-profit",
+        "registered charity"
       ],
       "fundingPurpose": [
-        "program delivery"
+        "program delivery",
+        "frontline service delivery",
+        "community outreach"
       ],
       "requiredDocuments": [
         "grant guidelines",
-        "project budget"
+        "project budget",
+        "latest financial statements",
+        "ACNC registration evidence"
+      ],
+      "eligibilityCriteria": [
+        "Open to not-for-profit organisations.",
+        "Program focus should align with women, children, housing, refuge, or DFV support.",
+        "Charity or ACNC registration may be required."
+      ],
+      "applicationProcess": [
+        "Open the source page to confirm application steps."
       ],
       "summary": "The Zahra Foundation is a not-for-profit that lights a path forward for women impacted by domestic abuse, providing free programs, services, education and grants promoting economic wellbeing and empowering participants to build a life that is free from poverty and abuse.",
+      "sourceExcerpt": "The Zahra Foundation | Australia 0 Skip to Content About The Zahra Foundation Honouring Zahra Frequently Asked Questions Governance Our Team Our Strategy Our Approach Annual Reports Policies What We Do Programs Financial Counselling Grants Workshops Advocacy & Awareness Corporate Training Events & News News & Media Events Domestic Abuse What is Financial Abuse Crisis Support The Next Steps What is Domestic Abuse Resource Library Get Involved DV Prevention Month Become a Partner Donate Fundraise ",
       "givingHistory": [],
       "signals": [
         "Online source retrieved",
@@ -852,8 +1008,8 @@
         "Applicant type signal"
       ],
       "sourceUrl": "https://zahrafoundation.org.au/",
-      "evidenceConfidence": "Medium",
-      "retrievedAt": "2026-05-29T04:39:56.543Z"
+      "evidenceConfidence": "High",
+      "retrievedAt": "2026-05-29T05:05:27.350Z"
     },
     {
       "id": "specialist-dfv-programs-national-open-grant-round-australian-www-communityfounda",
@@ -867,7 +1023,11 @@
       ],
       "causeAreas": [
         "domestic and family violence",
-        "women's safety"
+        "women's safety",
+        "crisis accommodation",
+        "housing",
+        "community services",
+        "financial wellbeing"
       ],
       "beneficiaries": [
         "women",
@@ -879,13 +1039,32 @@
         "registered charity"
       ],
       "fundingPurpose": [
-        "program delivery"
+        "program delivery",
+        "frontline service delivery",
+        "community outreach",
+        "capacity building",
+        "crisis support",
+        "evaluation"
       ],
       "requiredDocuments": [
         "grant guidelines",
-        "project budget"
+        "project budget",
+        "latest financial statements",
+        "ACNC registration evidence"
+      ],
+      "eligibilityCriteria": [
+        "Program focus should align with women, children, housing, refuge, or DFV support.",
+        "Open to not-for-profit organisations.",
+        "Charity or ACNC registration may be required."
+      ],
+      "applicationProcess": [
+        "Open the source page to confirm application steps.",
+        "Review the source page and apply through the funder's listed process.",
+        "Read grant guidelines and confirm eligibility criteria before drafting.",
+        "Confirm the closing date on the source page before prioritising."
       ],
       "summary": "The Specialist DFV Programs National Open Grant Round is a partnership between Paul Ramsay Foundation (PRF) and Australian Communities Foundation . Since 2017, PRF has granted over $38 million to organisations improving the safety of women and children experiencing domestic and family violence (DFV). In 2020 and 2021, PRF partnered with Australian Communities Foundation to distribute $3 million ...",
+      "sourceExcerpt": "Specialist DFV Programs: National Open Grant Round - Australian Communities Foundation Skip to content Ways to give About About Who We Are Who We Are Our Story Our Strategy Our Community Our Board Our Team Where We Work Publications Our Services Our Services Overview Family and Individual Giving Trusts and Foundations Professional Advisors NFP Organisations Corporate Giving Collective Giving Scholarships Legacy Giving ACF Advisory Funding Platform Impact Impact Overview Responsible Investing Imp",
       "givingHistory": [],
       "signals": [
         "Online source retrieved",
@@ -893,8 +1072,8 @@
         "Mary's House mission signal"
       ],
       "sourceUrl": "https://www.communityfoundation.org.au/grant-rounds/dfv/",
-      "evidenceConfidence": "Medium",
-      "retrievedAt": "2026-05-29T04:39:56.544Z"
+      "evidenceConfidence": "High",
+      "retrievedAt": "2026-05-29T05:05:27.350Z"
     },
     {
       "id": "grants-anrows-australia-x27-s-national-research-organisation-for-women-www-anrow",
@@ -911,7 +1090,10 @@
         "domestic and family violence",
         "women's safety",
         "community services",
-        "health and wellbeing"
+        "health and wellbeing",
+        "crisis accommodation",
+        "housing",
+        "financial wellbeing"
       ],
       "beneficiaries": [
         "women",
@@ -931,113 +1113,233 @@
         "grant guidelines",
         "project budget"
       ],
+      "eligibilityCriteria": [
+        "Program focus should align with women, children, housing, refuge, or DFV support.",
+        "NSW or local service delivery may be relevant."
+      ],
+      "applicationProcess": [
+        "Open the source page to confirm application steps.",
+        "Review the source page and apply through the funder's listed process.",
+        "Read grant guidelines and confirm eligibility criteria before drafting."
+      ],
       "summary": "Violence against women and children affects everybody. It impacts on the health, wellbeing and safety of a significant proportion of Australians throughout all states and territories and places an enormous burden on the nation&#x27;s economy across family and community services, health and hospitals, income-support and criminal justice systems.",
+      "sourceExcerpt": "Grants - ANROWS - Australia&#039;s National Research Organisation for Women&#039;s Safety Feeling unsafe?",
       "givingHistory": [],
       "signals": [
         "Online source retrieved",
         "Mary's House mission signal"
       ],
       "sourceUrl": "https://www.anrows.org.au/grants/",
-      "evidenceConfidence": "Medium",
-      "retrievedAt": "2026-05-29T04:39:56.544Z"
+      "evidenceConfidence": "High",
+      "retrievedAt": "2026-05-29T05:05:27.350Z"
     },
     {
-      "id": "dfsv-programs-and-funding-communities-and-justice-dcj-nsw-gov-au-service-provide",
-      "name": "DFSV programs and funding - Communities and Justice",
-      "funder": "NSW Government",
-      "type": "grant",
-      "amount": "Amount not listed",
+      "id": "new-funding-to-support-communities-affected-by-domestic-and-family-violence-www-",
+      "name": "New funding to support communities affected by domestic and family violence",
+      "funder": "New funding to support communities affected by domestic and family violence",
+      "type": "foundation",
+      "amount": "$13",
       "deadline": "2026-12-31",
       "location": [
         "Australia"
       ],
       "causeAreas": [
         "domestic and family violence",
-        "women's safety"
+        "women's safety",
+        "crisis accommodation",
+        "housing",
+        "community services",
+        "financial wellbeing",
+        "health and wellbeing"
       ],
       "beneficiaries": [
-        "families"
+        "families",
+        "women",
+        "children"
       ],
       "applicantTypes": [
         "not-for-profit",
-        "registered charity"
+        "registered charity",
+        "local government"
       ],
       "fundingPurpose": [
         "frontline service delivery",
-        "community outreach"
+        "community outreach",
+        "capacity building",
+        "crisis support",
+        "evaluation"
       ],
       "requiredDocuments": [
         "grant guidelines",
-        "project budget"
+        "project budget",
+        "latest financial statements",
+        "ACNC registration evidence"
       ],
-      "summary": "Find various support programs and funding opportunities for service providers to access to assist victim-survivors and people affected by domestic and family violence .",
+      "eligibilityCriteria": [
+        "Program focus should align with women, children, housing, refuge, or DFV support.",
+        "Open to not-for-profit organisations.",
+        "Charity or ACNC registration may be required."
+      ],
+      "applicationProcess": [
+        "Open the source page to confirm application steps.",
+        "Read grant guidelines and confirm eligibility criteria before drafting."
+      ],
+      "summary": "Nearly 60 organisations across Australia working with key groups affected by domestic and family violence (DFV) will receive funding to expand their reach, and boost the level of support available through specialist programs to counter violence .",
+      "sourceExcerpt": "New funding to support communities affected by domestic and family violence About Us About us Our Founder&#x27;s storyOur teamOur BoardFirst Nations Advisory CouncilWork with us How We Work How we work Our approachHow we investOur partnersPRF Fellows News & resourcesContact X Image courtesy of grant recipient Wellsprings for Women New funding to support communities affected by domestic and family violence PRF News By the PRF team Sep 06, 2023  Nearly 60 organisations across Australia working",
       "givingHistory": [],
       "signals": [
         "Online source retrieved",
         "Mary's House mission signal"
       ],
-      "sourceUrl": "https://dcj.nsw.gov.au/service-providers/supporting-family-domestic-sexual-violence-services/dfv-programs-funding.html",
-      "evidenceConfidence": "Medium",
-      "retrievedAt": "2026-05-29T04:39:56.544Z"
-    },
-    {
-      "id": "open-grants-to-help-end-domestic-and-family-violence-www-paulramsayfoundation-or",
-      "name": "Open grants to help end domestic and family violence",
-      "funder": "Open grants to help end domestic and family violence",
-      "type": "foundation",
-      "amount": "Amount not listed",
-      "deadline": "2026-12-31",
-      "location": [
-        "Australia",
-        "ACT"
-      ],
-      "causeAreas": [
-        "domestic and family violence",
-        "women's safety"
-      ],
-      "beneficiaries": [
-        "families"
-      ],
-      "applicantTypes": [
-        "not-for-profit",
-        "registered charity"
-      ],
-      "fundingPurpose": [
-        "program delivery"
-      ],
-      "requiredDocuments": [
-        "grant guidelines",
-        "project budget"
-      ],
-      "summary": "Organisations running specialist programs that work with key communities affected by domestic and family violence (DFV) have been urged to consider applying for a new range of grants to help grow their impact. Together with the Australian Communities Foundation (ACF) we&#x27;ve announced a Specialist DFV Programs National Open Grant Round.",
-      "givingHistory": [],
-      "signals": [
-        "Online source retrieved",
-        "Open round signal",
-        "Mary's House mission signal"
-      ],
-      "sourceUrl": "https://www.paulramsayfoundation.org.au/news-resources/open-grants-to-help-end-domestic-and-family-violence",
-      "evidenceConfidence": "Medium",
-      "retrievedAt": "2026-05-29T04:39:56.544Z"
+      "sourceUrl": "https://www.paulramsayfoundation.org.au/news-resources/new-funding-to-support-communities-affected-by-domestic-and-family-violence",
+      "evidenceConfidence": "High",
+      "retrievedAt": "2026-05-29T05:05:27.350Z"
     },
     {
       "id": "give-list-domestic-violence-australian-philanthropic-services-www-australianphil",
       "name": "Give list: Domestic violence - Australian Philanthropic Services",
       "funder": "australianphilanthropicservices.com.au",
       "type": "philanthropist",
-      "amount": "Amount not listed",
+      "amount": "up to $150,000",
       "deadline": "2026-12-31",
       "location": [
         "Australia"
       ],
       "causeAreas": [
         "domestic and family violence",
-        "women's safety"
+        "women's safety",
+        "crisis accommodation",
+        "housing",
+        "community services",
+        "financial wellbeing",
+        "health and wellbeing"
       ],
       "beneficiaries": [
-        "families"
+        "families",
+        "women",
+        "children"
       ],
       "applicantTypes": [
+        "registered charity",
+        "not-for-profit"
+      ],
+      "fundingPurpose": [
+        "frontline service delivery",
+        "community outreach",
+        "crisis support"
+      ],
+      "requiredDocuments": [
+        "grant guidelines",
+        "project budget",
+        "latest financial statements",
+        "ACNC registration evidence"
+      ],
+      "eligibilityCriteria": [
+        "Charity or ACNC registration may be required.",
+        "Program focus should align with women, children, housing, refuge, or DFV support.",
+        "Open to not-for-profit organisations.",
+        "NSW or local service delivery may be relevant."
+      ],
+      "applicationProcess": [
+        "Open the source page to confirm application steps."
+      ],
+      "summary": "A list of charities working to prevent domestic violence and provide critical support for individuals and families affected.",
+      "sourceExcerpt": "Give list: Domestic violence Australian Philanthropic Services GiversStructured giving options Private ancillary funds (PAFs) Giving funds – APS Foundation Giving Services Legacy planning with APS Foundation Advisers Charities InsightsArticles Media Reporting AboutOur story Governance Our people APS supporters Contact 1800 934 483 Menu Subscribe Client login Home Articles Give list: Domestic violence Give list: Domestic violence This give list provides a range of not-for-profit organisations wor",
+      "givingHistory": [],
+      "signals": [
+        "Online source retrieved",
+        "Mary's House mission signal"
+      ],
+      "sourceUrl": "https://www.australianphilanthropicservices.com.au/give-list-domestic-violence/",
+      "evidenceConfidence": "High",
+      "retrievedAt": "2026-05-29T05:05:27.350Z"
+    },
+    {
+      "id": "granting-ideas-domestic-and-family-violence-australian-communities-www-community",
+      "name": "Granting Ideas: Domestic and family violence - Australian Communities ...",
+      "funder": "Granting Ideas",
+      "type": "philanthropist",
+      "amount": "$4",
+      "deadline": "2026-12-31",
+      "location": [
+        "Australia"
+      ],
+      "causeAreas": [
+        "domestic and family violence",
+        "women's safety",
+        "crisis accommodation",
+        "housing",
+        "community services",
+        "financial wellbeing",
+        "health and wellbeing"
+      ],
+      "beneficiaries": [
+        "families",
+        "women",
+        "children"
+      ],
+      "applicantTypes": [
+        "not-for-profit",
+        "registered charity"
+      ],
+      "fundingPurpose": [
+        "frontline service delivery",
+        "community outreach",
+        "crisis support"
+      ],
+      "requiredDocuments": [
+        "grant guidelines",
+        "project budget",
+        "latest financial statements",
+        "ACNC registration evidence"
+      ],
+      "eligibilityCriteria": [
+        "Program focus should align with women, children, housing, refuge, or DFV support.",
+        "Open to not-for-profit organisations.",
+        "Charity or ACNC registration may be required.",
+        "NSW or local service delivery may be relevant."
+      ],
+      "applicationProcess": [
+        "Open the source page to confirm application steps.",
+        "Review the source page and apply through the funder's listed process."
+      ],
+      "summary": "Advocates are also concerned about the equitable distribution of funding . Because of social inequality and discrimination, some groups of people experience significantly higher rates of violence generally, including family violence . Philanthropy has a role to play in ensuring these groups receive targeted support.",
+      "sourceExcerpt": "Granting Ideas: Domestic and family violence - Australian Communities Foundation Skip to content Ways to give About About Who We Are Who We Are Our Story Our Strategy Our Community Our Board Our Team Where We Work Publications Our Services Our Services Overview Family and Individual Giving Trusts and Foundations Professional Advisors NFP Organisations Corporate Giving Collective Giving Scholarships Legacy Giving ACF Advisory Funding Platform Impact Impact Overview Responsible Investing Impact Fu",
+      "givingHistory": [],
+      "signals": [
+        "Online source retrieved",
+        "Mary's House mission signal"
+      ],
+      "sourceUrl": "https://www.communityfoundation.org.au/article/granting-ideas-domestic-and-family-violence/",
+      "evidenceConfidence": "High",
+      "retrievedAt": "2026-05-29T05:05:27.350Z"
+    },
+    {
+      "id": "australia-x27-s-wealthiest-come-together-to-tackle-family-violence-www-afr-com-w",
+      "name": "Australia&#x27;s wealthiest come together to tackle family violence",
+      "funder": "afr.com",
+      "type": "philanthropist",
+      "amount": "$30",
+      "deadline": "2026-12-31",
+      "location": [
+        "Australia"
+      ],
+      "causeAreas": [
+        "domestic and family violence",
+        "women's safety",
+        "crisis accommodation",
+        "housing",
+        "community services",
+        "financial wellbeing",
+        "health and wellbeing"
+      ],
+      "beneficiaries": [
+        "women",
+        "families",
+        "children"
+      ],
+      "applicantTypes": [
+        "not-for-profit",
         "registered charity"
       ],
       "fundingPurpose": [
@@ -1046,17 +1348,30 @@
       ],
       "requiredDocuments": [
         "grant guidelines",
-        "project budget"
+        "project budget",
+        "latest financial statements",
+        "ACNC registration evidence"
       ],
-      "summary": "A list of charities working to prevent domestic violence and provide critical support for individuals and families affected.",
+      "eligibilityCriteria": [
+        "Program focus should align with women, children, housing, refuge, or DFV support.",
+        "Open to not-for-profit organisations.",
+        "Charity or ACNC registration may be required."
+      ],
+      "applicationProcess": [
+        "Open the source page to confirm application steps.",
+        "Review the source page and apply through the funder's listed process.",
+        "Read grant guidelines and confirm eligibility criteria before drafting."
+      ],
+      "summary": "The Forrest, Ramsay, Snow and Myer families have joined a coalition of 11 philanthropic organisations donating more than $30 million to support women in leadership and end violence against women ...",
+      "sourceExcerpt": "Australian Rich Lister Forrest, Ramsay, Snow and Myer families donate $32.8 million to end domestic violence and support women in leadershipSkip to navigationSkip to contentSkip to footerHelp using this website - Accessibility statementToday&#x27;s Paper Today&#x27;s Paper Markets Data Events Lists The Australian Financial Review Menu Newsfeed Newsfeed Home CompaniesFinancial Services Mining Professional Services Retail Telecommunications Energy Healthcare & Fitness Infrastructure Transport Medi",
       "givingHistory": [],
       "signals": [
         "Online source retrieved",
         "Mary's House mission signal"
       ],
-      "sourceUrl": "https://www.australianphilanthropicservices.com.au/give-list-domestic-violence/",
-      "evidenceConfidence": "Medium",
-      "retrievedAt": "2026-05-29T04:39:56.544Z"
+      "sourceUrl": "https://www.afr.com/wealth/people/australia-s-wealthiest-come-together-to-tackle-family-violence-20260420-p5zpjg",
+      "evidenceConfidence": "High",
+      "retrievedAt": "2026-05-29T05:05:27.350Z"
     },
     {
       "id": "pdf-australia-x27-s-wealthiest-come-together-to-tackle-family-violence-www-snowf",
@@ -1089,40 +1404,172 @@
         "grant guidelines",
         "project budget"
       ],
+      "eligibilityCriteria": [
+        "Program focus should align with women, children, housing, refuge, or DFV support.",
+        "Open to not-for-profit organisations."
+      ],
+      "applicationProcess": [
+        "Open the source page to confirm application steps."
+      ],
       "summary": "The Forrest, Ramsay, Snow and Myer families have joined a coalition of 11 philanthropic organisations donating more than $30 million to support women in leadership and end violence against women and children .",
+      "sourceExcerpt": "%PDF-1.4 %���� 1 0 obj > endobj 3 0 obj > endobj 8 0 obj > endobj 10 0 obj > stream x�}��J�\u0000\u0014��Ԃ(��\u000e\u001d\u001c28�h��iRpi\"\u0016�V��S��A�OHS�\u0001tspu+.���c(\b\u000e��#����AR�x�������@�\u0000���?��F�\u0010[V[�G@`*�\u001d\u0005dK��$���O.K \u001do�\u0002\u001f@\u0014��6\b\u001d`�O�,f'�˘O� \u0002a\u0012sx�0A�\u00036�\u0019vf��8�\u0006��{c7��%op�\u0004Z�:u� ���Q�� ��\u0014�0Q٣F \u0019\u0015\u0019�*\u001a��Ԑ(�S����DGACAa\u0017�j�g�rx\u0003�\u0017�]��s\u000f\u0017PxM�� ����c�\u001d\u0007vhO�> stream x���K����?�Bʈ\u001c\u0011o�+x$ �\u0011 �\u001d'�\\D\u0012�\u001d7Dp\u001cd�@�]�F\\��ۼ�u����۷o+�ʭ�-�����\u0007r�\u001c���\\\u0015�#�� ������g�}600`��x�Je2\u0019����F�`}}](\u0014��|�כN��J%�Ñ���`P���x�O?�����~�~~\u001er�7��!\u0010�/���",
       "givingHistory": [],
       "signals": [
         "Online source retrieved",
         "Mary's House mission signal"
       ],
       "sourceUrl": "https://www.snowfoundation.org.au/wp-content/uploads/2026/04/Australian-Rich-Lister-Forrest-Ramsay-Snow-and-Myer-families-donate-32.8-million-to-end-domestic-violence-and-support-women-i.pdf",
-      "evidenceConfidence": "Medium",
-      "retrievedAt": "2026-05-29T04:39:56.544Z"
+      "evidenceConfidence": "High",
+      "retrievedAt": "2026-05-29T05:05:27.350Z"
     },
     {
-      "id": "friends-with-dignity-friends-with-dignity-supporting-victims-of-friendswithdigni",
-      "name": "Friends With Dignity | Friends With Dignity Supporting Victims of ...",
-      "funder": "friendswithdignity.org.au",
+      "id": "dfsv-programs-and-funding-communities-and-justice-dcj-nsw-gov-au-service-provide",
+      "name": "DFSV programs and funding - Communities and Justice",
+      "funder": "NSW Government",
       "type": "grant",
-      "amount": "Amount not listed",
+      "amount": "$2",
       "deadline": "2026-12-31",
       "location": [
-        "Australia",
-        "ACT"
+        "Australia"
       ],
       "causeAreas": [
         "domestic and family violence",
-        "women's safety"
+        "women's safety",
+        "crisis accommodation",
+        "housing",
+        "community services",
+        "financial wellbeing",
+        "health and wellbeing"
+      ],
+      "beneficiaries": [
+        "families",
+        "women",
+        "children"
+      ],
+      "applicantTypes": [
+        "not-for-profit",
+        "registered charity",
+        "local government"
+      ],
+      "fundingPurpose": [
+        "frontline service delivery",
+        "community outreach",
+        "crisis support",
+        "evaluation"
+      ],
+      "requiredDocuments": [
+        "grant guidelines",
+        "project budget",
+        "latest financial statements"
+      ],
+      "eligibilityCriteria": [
+        "Program focus should align with women, children, housing, refuge, or DFV support.",
+        "NSW or local service delivery may be relevant."
+      ],
+      "applicationProcess": [
+        "Open the source page to confirm application steps.",
+        "Review the source page and apply through the funder's listed process.",
+        "Read grant guidelines and confirm eligibility criteria before drafting.",
+        "Confirm the closing date on the source page before prioritising."
+      ],
+      "summary": "Find various support programs and funding opportunities for service providers to access to assist victim-survivors and people affected by domestic and family violence .",
+      "sourceExcerpt": "DFSV programs and funding | Communities and Justice Skip to content Skip to search A NSW Government website home Listen Communities and Justice menu Open Menu search Show Search Enter search terms: search Submit search close Close search languageLanguage expand_more English Afrikaans (Afrikaans) Albanian (shqip) Arabic (العربية) Armenian (Հայերեն) Azerbaijani (Azərbaycan) Basque (Euskara) Belarusian (Беларуская) Bulgarian (Български) Bengali (বাংলা) Catalan (Català) Chinese Simplified (简体中文) Chi",
+      "givingHistory": [],
+      "signals": [
+        "Online source retrieved",
+        "Mary's House mission signal"
+      ],
+      "sourceUrl": "https://dcj.nsw.gov.au/service-providers/supporting-family-domestic-sexual-violence-services/dfv-programs-funding.html",
+      "evidenceConfidence": "High",
+      "retrievedAt": "2026-05-29T05:05:27.351Z"
+    },
+    {
+      "id": "social-affordable-housing-nhif-housing-australia-www-housingaustralia-gov-au-nat",
+      "name": "Social & Affordable Housing NHIF | Housing Australia",
+      "funder": "housingaustralia.gov.au",
+      "type": "grant",
+      "amount": "$1",
+      "deadline": "2026-12-31",
+      "location": [
+        "Australia"
+      ],
+      "causeAreas": [
+        "domestic and family violence",
+        "women's safety",
+        "crisis accommodation",
+        "housing",
+        "community services"
       ],
       "beneficiaries": [
         "women",
-        "children"
+        "children",
+        "families"
+      ],
+      "applicantTypes": [
+        "not-for-profit",
+        "registered charity",
+        "local government"
+      ],
+      "fundingPurpose": [
+        "crisis support",
+        "frontline service delivery",
+        "community outreach"
+      ],
+      "requiredDocuments": [
+        "grant guidelines",
+        "project budget",
+        "latest financial statements",
+        "ACNC registration evidence"
+      ],
+      "eligibilityCriteria": [
+        "Program focus should align with women, children, housing, refuge, or DFV support.",
+        "Charity or ACNC registration may be required.",
+        "NSW or local service delivery may be relevant."
+      ],
+      "applicationProcess": [
+        "Open the source page to confirm application steps.",
+        "Review the source page and apply through the funder's listed process.",
+        "Read grant guidelines and confirm eligibility criteria before drafting."
+      ],
+      "summary": "What is the NHIF CT? The NHIF Crisis and Transitional (NHIF CT) is a demand-driven program that provides grants and loans to deliver housing solutions for vulnerable Australians, including women and children experiencing family and domestic violence , and youth at risk of, or experiencing, homelessness.",
+      "sourceExcerpt": "Social & Affordable Housing NHIF | Housing Australia Skip to main content Home Home buyers Home buyers Our impact We've helped over 243,000 Australians to buy their own home.",
+      "givingHistory": [],
+      "signals": [
+        "Online source retrieved",
+        "Mary's House mission signal"
+      ],
+      "sourceUrl": "https://www.housingaustralia.gov.au/national-housing-infrastructure-facility-crisis-and-transitional-housing-nhif-ct",
+      "evidenceConfidence": "High",
+      "retrievedAt": "2026-05-29T05:05:27.351Z"
+    },
+    {
+      "id": "grants-for-the-crisis-and-transitional-accommodation-program-treasury-gov-au-pol",
+      "name": "Grants for the Crisis and Transitional Accommodation Program",
+      "funder": "treasury.gov.au",
+      "type": "grant",
+      "amount": "$100",
+      "deadline": "2026-12-31",
+      "location": [
+        "Australia"
+      ],
+      "causeAreas": [
+        "domestic and family violence",
+        "women's safety",
+        "crisis accommodation",
+        "housing",
+        "community services"
+      ],
+      "beneficiaries": [
+        "women",
+        "children",
+        "families"
       ],
       "applicantTypes": [
         "not-for-profit",
         "registered charity"
       ],
       "fundingPurpose": [
+        "crisis support",
         "frontline service delivery",
         "community outreach"
       ],
@@ -1130,144 +1577,23 @@
         "grant guidelines",
         "project budget"
       ],
-      "summary": "Domestic violence affects 1 in 4 women and 1 in 14 men in Australia (pmc.gov.au). 2 in 5 Australian children are exposed to domestic violence (acms.au). At Friends with Dignity, we believe every survivor—and their children—deserves a fresh start. Through the dedication of our volunteers, sponsors, and donors, we provide safe, welcoming homes and practical support to help survivors of ...",
-      "givingHistory": [],
-      "signals": [
-        "Online source retrieved",
-        "Mary's House mission signal"
+      "eligibilityCriteria": [
+        "Program focus should align with women, children, housing, refuge, or DFV support."
       ],
-      "sourceUrl": "https://friendswithdignity.org.au/",
-      "evidenceConfidence": "Medium",
-      "retrievedAt": "2026-05-29T04:39:56.544Z"
-    },
-    {
-      "id": "housing-australia-future-fund-social-and-affordable-housing-www-dss-gov-au-natio",
-      "name": "Housing Australia Future Fund - social and affordable housing",
-      "funder": "dss.gov.au",
-      "type": "grant",
-      "amount": "$10",
-      "deadline": "2026-12-31",
-      "location": [
-        "Australia",
-        "ACT"
-      ],
-      "causeAreas": [
-        "domestic and family violence",
-        "women's safety",
-        "crisis accommodation",
-        "housing"
-      ],
-      "beneficiaries": [
-        "women",
-        "children",
-        "families"
-      ],
-      "applicantTypes": [
-        "not-for-profit",
-        "registered charity"
-      ],
-      "fundingPurpose": [
-        "frontline service delivery",
-        "community outreach",
-        "crisis support"
-      ],
-      "requiredDocuments": [
-        "grant guidelines",
-        "project budget"
-      ],
-      "summary": "Activity details The $10 billion Housing Australia Future Fund will deliver 30,000 new social and affordable housing properties in the first 5 years. Funding will also be used to support acute housing needs, which in the first 5 years includes $100 million for crisis and transitional housing options for women and children experiencing family and domestic violence (FDV), and older women at risk ...",
-      "givingHistory": [],
-      "signals": [
-        "Online source retrieved",
-        "Mary's House mission signal"
-      ],
-      "sourceUrl": "https://www.dss.gov.au/national-plan-end-violence-against-women-and-children/progress/first-action-plan-progress/first-action-plan-activities-addendum/housing-australia-future-fund-social-and-affordable-housing",
-      "evidenceConfidence": "Medium",
-      "retrievedAt": "2026-05-29T04:39:56.544Z"
-    },
-    {
-      "id": "grants-for-the-crisis-and-transitional-accommodation-program-treasury-gov-au-pol",
-      "name": "Grants for the Crisis and Transitional Accommodation Program",
-      "funder": "treasury.gov.au",
-      "type": "grant",
-      "amount": "Amount not listed",
-      "deadline": "2026-12-31",
-      "location": [
-        "Australia"
-      ],
-      "causeAreas": [
-        "domestic and family violence",
-        "women's safety",
-        "crisis accommodation",
-        "housing"
-      ],
-      "beneficiaries": [
-        "women",
-        "children",
-        "families"
-      ],
-      "applicantTypes": [
-        "not-for-profit",
-        "registered charity"
-      ],
-      "fundingPurpose": [
-        "crisis support"
-      ],
-      "requiredDocuments": [
-        "grant guidelines",
-        "project budget"
+      "applicationProcess": [
+        "Open the source page to confirm application steps.",
+        "Read grant guidelines and confirm eligibility criteria before drafting."
       ],
       "summary": "women and children experiencing family and domestic violence older women at risk of homelessness. This is part of the Housing Australia Future Fund. The Crisis and Transitional Accommodation Program is a 5-year capital works program. Grants will fund building, remodelling, expanding or purchasing new accommodation.",
+      "sourceExcerpt": "Grants for the Crisis and Transitional Accommodation Program | Treasury.gov.au Skip to main content Toggle navigation Treasury.gov.au Keyword Content type Consultation FOI Disclosure Publication Review Speech Secondary Nav Ministers Careers Contact Subscribe Main navigation Policy Topics Banking and finance Budget Business and industry Consumers and community Economy Future Made in Australia Housing Measuring what matters Superannuation Taxation Publications Consultations Reviews and inquiries M",
       "givingHistory": [],
       "signals": [
         "Online source retrieved",
         "Mary's House mission signal"
       ],
       "sourceUrl": "https://treasury.gov.au/policy-topics/housing/crisis-transitional-accommodation-program",
-      "evidenceConfidence": "Medium",
-      "retrievedAt": "2026-05-29T04:39:56.544Z"
-    },
-    {
-      "id": "social-affordable-housing-nhif-housing-australia-www-housingaustralia-gov-au-nat",
-      "name": "Social & Affordable Housing NHIF | Housing Australia",
-      "funder": "housingaustralia.gov.au",
-      "type": "grant",
-      "amount": "Amount not listed",
-      "deadline": "2026-12-31",
-      "location": [
-        "Australia"
-      ],
-      "causeAreas": [
-        "domestic and family violence",
-        "women's safety",
-        "crisis accommodation",
-        "housing"
-      ],
-      "beneficiaries": [
-        "women",
-        "children",
-        "families"
-      ],
-      "applicantTypes": [
-        "not-for-profit",
-        "registered charity"
-      ],
-      "fundingPurpose": [
-        "crisis support"
-      ],
-      "requiredDocuments": [
-        "grant guidelines",
-        "project budget"
-      ],
-      "summary": "What is the NHIF CT? The NHIF Crisis and Transitional (NHIF CT) is a demand-driven program that provides grants and loans to deliver housing solutions for vulnerable Australians, including women and children experiencing family and domestic violence , and youth at risk of, or experiencing, homelessness.",
-      "givingHistory": [],
-      "signals": [
-        "Online source retrieved",
-        "Mary's House mission signal"
-      ],
-      "sourceUrl": "https://www.housingaustralia.gov.au/national-housing-infrastructure-facility-crisis-and-transitional-housing-nhif-ct",
-      "evidenceConfidence": "Medium",
-      "retrievedAt": "2026-05-29T04:39:56.544Z"
+      "evidenceConfidence": "High",
+      "retrievedAt": "2026-05-29T05:05:27.351Z"
     }
   ]
 }

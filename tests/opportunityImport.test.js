@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 
 import {
   buildKeywordOpportunity,
+  enrichOpportunityFromPage,
   mergeOpportunityLists,
   parseNswGrantCards
 } from "../src/lib/opportunityImport.js";
@@ -28,6 +29,7 @@ test("parseNswGrantCards extracts open NSW grant cards from listing HTML", () =>
   assert.equal(results[0].amount, "Up to $100,000");
   assert.equal(results[0].sourceUrl, "https://www.nsw.gov.au/grants-and-funding/womens-safety-community-grants");
   assert.ok(results[0].causeAreas.includes("women's safety"));
+  assert.match(results[0].sourceExcerpt, /women, children and community safety/i);
 });
 
 test("buildKeywordOpportunity normalizes a public source hit into app schema", () => {
@@ -95,4 +97,21 @@ test("mergeOpportunityLists deduplicates by source URL and keeps seeded fallback
 
   assert.equal(merged.length, 1);
   assert.equal(merged[0].name, "Community grant");
+});
+
+test("enrichOpportunityFromPage adds page-derived details without losing normalized fields", () => {
+  const opportunity = buildKeywordOpportunity({
+    title: "Women safety housing grant",
+    url: "https://example.org/grant",
+    snippet: "Open to Australian charities."
+  });
+  const enriched = enrichOpportunityFromPage(
+    opportunity,
+    "<main><p>Applications close 20 August 2026.</p><p>Eligible applicants are not-for-profit charities supporting women and children escaping domestic violence.</p><p>Applicants must submit a project plan, budget and audited financial statements.</p></main>"
+  );
+
+  assert.equal(enriched.deadline, "2026-08-20");
+  assert.ok(enriched.eligibilityCriteria.some((item) => item.includes("not-for-profit")));
+  assert.ok(enriched.requiredDocuments.includes("latest financial statements"));
+  assert.match(enriched.sourceExcerpt, /Eligible applicants/);
 });

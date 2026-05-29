@@ -72,6 +72,21 @@ test("assessOpportunity reduces score when a deadline has passed", () => {
   assert.ok(result.risks.some((risk) => risk.includes("passed")));
 });
 
+test("buildChatAnswer answers common grant detail questions directly", () => {
+  const prospect = {
+    ...opportunities[0],
+    eligibilityCriteria: ["Open to registered charities in NSW"],
+    applicationProcess: ["Apply through the funder portal"],
+    sourceExcerpt: "This program funds frontline services for women and children."
+  };
+
+  assert.match(buildChatAnswer("How much funding is available?", prospect), /\$50,000-\$250,000/);
+  assert.match(buildChatAnswer("Who can apply?", prospect), /registered charities in NSW/);
+  assert.match(buildChatAnswer("How do we apply?", prospect), /funder portal/);
+  assert.match(buildChatAnswer("What is it for?", prospect), /frontline service delivery/);
+}
+);
+
 test("normalizeImportedOpportunities prepends new online records and skips duplicates", () => {
   const imported = [
     {
