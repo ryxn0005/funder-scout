@@ -1,0 +1,236 @@
+import {
+  assessOpportunity,
+  buildChatAnswer,
+  formatDate,
+  marysHouseProfile,
+  opportunities,
+  rankedOpportunities
+} from "./lib/funderScout.js";
+
+const state = {
+  selectedId: "nsw-womens-safety",
+  query: "",
+  type: "all",
+  chat: [
+    {
+      role: "assistant",
+      text: "Ask about eligibility, required documents, deadlines, fit score, or similar opportunities."
+    }
+  ],
+  explainOpen: false,
+  reportOpen: false
+};
+
+const app = document.querySelector("#app");
+
+function getVisibleOpportunities() {
+  const query = state.query.trim().toLowerCase();
+  return rankedOpportunities(opportunities).filter((item) => {
+    const typeMatch = state.type === "all" || item.type === state.type;
+    const text = `${item.name} ${item.funder} ${item.summary} ${item.causeAreas.join(" ")}`.toLowerCase();
+    return typeMatch && (!query || text.includes(query));
+  });
+}
+
+function selectedOpportunity() {
+  return opportunities.find((item) => item.id === state.selectedId) || opportunities[0];
+}
+
+function render() {
+  const items = getVisibleOpportunities();
+  const selected = selectedOpportunity();
+  const selectedAssessment = assessOpportunity(selected, marysHouseProfile);
+
+  app.innerHTML = `
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Hackathon prototype</p>
+        <h1>Funder Scout</h1>
+      </div>
+      <button class="primary" data-action="report">Prospect report</button>
+    </header>
+
+    <main class="shell">
+      <section class="profile-panel">
+        <p class="eyebrow">Organisation profile</p>
+        <h2>${marysHouseProfile.name}</h2>
+        <p>${marysHouseProfile.status} supporting women and children escaping domestic and family violence across NSW.</p>
+        <div class="tag-list">
+          ${marysHouseProfile.causes.map((tag) => `<span>${tag}</span>`).join("")}
+        </div>
+        <div class="source-block">
+          ${marysHouseProfile.sources.map((source) => `<a href="${source.url}" target="_blank" rel="noreferrer">${source.label}</a>`).join("")}
+        </div>
+      </section>
+
+      <section class="dashboard">
+        <div class="toolbar">
+          <label>
+            <span>Search opportunities</span>
+            <input id="search" value="${state.query}" placeholder="women's safety, housing, philanthropist..." />
+          </label>
+          <label>
+            <span>Type</span>
+            <select id="type">
+              ${["all", "grant", "foundation", "corporate", "philanthropist"].map((type) => `<option value="${type}" ${state.type === type ? "selected" : ""}>${type}</option>`).join("")}
+            </select>
+          </label>
+        </div>
+
+        <div class="cards">
+          ${items.map(renderCard).join("")}
+        </div>
+      </section>
+
+      <aside class="detail">
+        ${renderDetail(selected, selectedAssessment)}
+      </aside>
+    </main>
+
+    ${state.explainOpen ? renderExplain(selected, selectedAssessment) : ""}
+    ${state.reportOpen ? renderReport() : ""}
+  `;
+
+  bindEvents();
+}
+
+function renderCard(item) {
+  const assessment = item.assessment;
+  return `
+    <article class="card ${state.selectedId === item.id ? "selected" : ""}" data-id="${item.id}">
+      <div class="card-head">
+        <span class="type">${item.type}</span>
+        <strong>${assessment.score}/100</strong>
+      </div>
+      <h3>${item.name}</h3>
+      <p>${item.funder}</p>
+      <p class="muted">${item.summary}</p>
+      <div class="meta-row">
+        <span>${assessment.eligibility}</span>
+        <span>${formatDate(item.deadline)}</span>
+      </div>
+    </article>
+  `;
+}
+
+function renderDetail(item, assessment) {
+  return `
+    <div class="detail-head">
+      <div>
+        <p class="eyebrow">${item.type}</p>
+        <h2>${item.name}</h2>
+        <p>${item.funder}</p>
+      </div>
+      <div class="score">${assessment.score}</div>
+    </div>
+    <div class="notice">AI-assisted research only. Human verification required before applying or contacting a donor.</div>
+    <dl class="facts">
+      <div><dt>Amount</dt><dd>${item.amount}</dd></div>
+      <div><dt>Deadline</dt><dd>${formatDate(item.deadline)}</dd></div>
+      <div><dt>Eligibility</dt><dd>${assessment.eligibility}</dd></div>
+      <div><dt>Documents</dt><dd>${item.requiredDocuments.join(", ")}</dd></div>
+    </dl>
+    <button class="secondary" data-action="explain">Explain score</button>
+    <section>
+      <h3>Recommendation</h3>
+      <p>${assessment.recommendation}</p>
+      <h3>Giving history</h3>
+      ${item.givingHistory.length ? item.givingHistory.map((row) => `<p>${row.year}: ${row.recipient}, ${row.amount}, ${row.cause}</p>`).join("") : "<p>No giving history found in seeded demo data.</p>"}
+      <h3>How to connect</h3>
+      <ul>${item.signals.map((signal) => `<li>${signal}</li>`).join("")}</ul>
+      <h3>Source</h3>
+      <a href="${item.sourceUrl}" target="_blank" rel="noreferrer">${item.sourceUrl}</a>
+    </section>
+    <section class="chat">
+      <h3>Grant and donor assistant</h3>
+      <div class="messages">
+        ${state.chat.map((message) => `<div class="message ${message.role}">${message.text.replaceAll("\n", "<br />")}</div>`).join("")}
+      </div>
+      <form id="chat-form">
+        <input id="chat-input" placeholder="Ask about this opportunity..." />
+        <button class="primary">Ask</button>
+      </form>
+    </section>
+  `;
+}
+
+function renderExplain(item, assessment) {
+  return `
+    <div class="modal-backdrop" data-action="close-modal">
+      <section class="modal" role="dialog" aria-modal="true" aria-label="Score explanation">
+        <button class="icon-button" data-action="close-modal">x</button>
+        <h2>Why ${assessment.score}/100?</h2>
+        <div class="breakdown">
+          ${Object.entries(assessment.breakdown).map(([key, value]) => `<div><span>${key}</span><strong>${value}</strong></div>`).join("")}
+        </div>
+        <h3>Matched evidence</h3>
+        <p>${assessment.summary}</p>
+        <h3>Risks and missing checks</h3>
+        <ul>${assessment.missing.map((risk) => `<li>${risk}</li>`).join("")}</ul>
+        <p class="muted">Source: <a href="${item.sourceUrl}" target="_blank" rel="noreferrer">${item.sourceUrl}</a></p>
+      </section>
+    </div>
+  `;
+}
+
+function renderReport() {
+  const rows = rankedOpportunities(opportunities);
+  return `
+    <div class="modal-backdrop" data-action="close-report">
+      <section class="modal wide" role="dialog" aria-modal="true" aria-label="Prospect report">
+        <button class="icon-button" data-action="close-report">x</button>
+        <h2>Prospect report</h2>
+        <table>
+          <thead><tr><th>Rank</th><th>Funder</th><th>Score</th><th>Deadline</th><th>Eligibility</th><th>Source</th></tr></thead>
+          <tbody>
+            ${rows.map((item, index) => `<tr><td>${index + 1}</td><td>${item.funder}</td><td>${item.assessment.score}</td><td>${formatDate(item.deadline)}</td><td>${item.assessment.eligibility}</td><td><a href="${item.sourceUrl}" target="_blank" rel="noreferrer">Open</a></td></tr>`).join("")}
+          </tbody>
+        </table>
+        <p class="notice">AI-generated content. All data requires independent human verification before use. Mary's House Services - ${formatDate("2026-05-29")}</p>
+      </section>
+    </div>
+  `;
+}
+
+function bindEvents() {
+  document.querySelectorAll("[data-id]").forEach((card) => {
+    card.addEventListener("click", () => {
+      state.selectedId = card.dataset.id;
+      state.chat = state.chat.slice(0, 1);
+      render();
+    });
+  });
+
+  document.querySelector("#search")?.addEventListener("input", (event) => {
+    state.query = event.target.value;
+    render();
+  });
+
+  document.querySelector("#type")?.addEventListener("change", (event) => {
+    state.type = event.target.value;
+    render();
+  });
+
+  document.querySelectorAll("[data-action]").forEach((element) => {
+    element.addEventListener("click", (event) => {
+      const action = event.currentTarget.dataset.action;
+      if (action === "explain") state.explainOpen = true;
+      if (action === "close-modal") state.explainOpen = false;
+      if (action === "report") state.reportOpen = true;
+      if (action === "close-report") state.reportOpen = false;
+      render();
+    });
+  });
+
+  document.querySelector("#chat-form")?.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const input = document.querySelector("#chat-input");
+    const text = input.value.trim();
+    if (!text) return;
+    state.chat.push({ role: "user", text });
+    state.chat.push({ role: "assistant", text: buildChatAnswer(text, selectedOpportunity(), opportunities) });
+    render();
+  });
+}
+
+render();
