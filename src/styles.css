@@ -112,6 +112,29 @@ select {
   gap: 12px;
 }
 
+.pager {
+  align-items: center;
+  background: #ffffff;
+  border: 1px solid #ded8cd;
+  border-radius: 8px;
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+  margin-top: 14px;
+  padding: 10px 12px;
+}
+
+.pager span {
+  color: #5f665f;
+  font-size: 14px;
+  text-align: center;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
 .card {
   background: #ffffff;
   border: 1px solid #ded8cd;
@@ -326,11 +349,13 @@ td {
 @media (max-width: 640px) {
   .topbar,
   .toolbar,
+  .pager,
   #chat-form {
     grid-template-columns: 1fr;
   }
 
   .topbar,
+  .pager,
   .detail-head {
     align-items: stretch;
     flex-direction: column;

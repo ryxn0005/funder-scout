@@ -15,6 +15,7 @@ const state = {
   selectedId: "nsw-womens-safety",
   query: "",
   type: "all",
+  page: 0,
   chat: [
     {
       role: "assistant",
@@ -40,8 +41,23 @@ function selectedOpportunity() {
   return state.opportunities.find((item) => item.id === state.selectedId) || state.opportunities[0];
 }
 
+function getOpportunityWindow(items) {
+  const pageSize = 5;
+  const totalPages = Math.max(1, Math.ceil(items.length / pageSize));
+  const page = Math.min(state.page, totalPages - 1);
+
+  return {
+    page,
+    pageSize,
+    totalPages,
+    start: page * pageSize,
+    items: items.slice(page * pageSize, page * pageSize + pageSize)
+  };
+}
+
 function render() {
   const items = getVisibleOpportunities();
+  const window = getOpportunityWindow(items);
   const selected = selectedOpportunity();
   const selectedAssessment = assessOpportunity(selected, marysHouseProfile);
 
@@ -86,7 +102,12 @@ function render() {
         </div>
 
         <div class="cards">
-          ${items.map(renderCard).join("")}
+          ${window.items.map(renderCard).join("")}
+        </div>
+        <div class="pager">
+          <button class="secondary" data-action="prev-page" ${window.page === 0 ? "disabled" : ""}>Previous</button>
+          <span>Window ${window.page + 1} of ${window.totalPages} · showing ${items.length ? window.start + 1 : 0}-${Math.min(window.start + window.pageSize, items.length)} of ${items.length}</span>
+          <button class="secondary" data-action="next-page" ${window.page >= window.totalPages - 1 ? "disabled" : ""}>Next</button>
         </div>
       </section>
 
@@ -211,11 +232,13 @@ function bindEvents() {
 
   document.querySelector("#search")?.addEventListener("input", (event) => {
     state.query = event.target.value;
+    state.page = 0;
     render();
   });
 
   document.querySelector("#type")?.addEventListener("change", (event) => {
     state.type = event.target.value;
+    state.page = 0;
     render();
   });
 
@@ -226,6 +249,8 @@ function bindEvents() {
       if (action === "close-modal") state.explainOpen = false;
       if (action === "report") state.reportOpen = true;
       if (action === "close-report") state.reportOpen = false;
+      if (action === "prev-page") state.page = Math.max(0, state.page - 1);
+      if (action === "next-page") state.page += 1;
       render();
     });
   });
