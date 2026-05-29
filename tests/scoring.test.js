@@ -1,0 +1,53 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+
+import {
+  assessOpportunity,
+  buildChatAnswer,
+  marysHouseProfile,
+  opportunities
+} from "../src/lib/funderScout.js";
+
+test("assessOpportunity returns a transparent score out of 100", () => {
+  const top = assessOpportunity(opportunities[0], marysHouseProfile);
+
+  assert.equal(top.score, 92);
+  assert.equal(top.eligibility, "Likely eligible");
+  assert.deepEqual(Object.keys(top.breakdown), [
+    "mission",
+    "beneficiaries",
+    "geography",
+    "applicant",
+    "purpose",
+    "deadline",
+    "evidence"
+  ]);
+  assert.match(top.summary, /domestic and family violence/i);
+});
+
+test("assessOpportunity flags weak or missing eligibility evidence", () => {
+  const prospect = opportunities.find((item) => item.id === "tech-for-good-global");
+  const result = assessOpportunity(prospect, marysHouseProfile);
+
+  assert.equal(result.eligibility, "Needs verification");
+  assert.ok(result.risks.some((risk) => risk.includes("Australian funding")));
+  assert.ok(result.score < 70);
+});
+
+test("buildChatAnswer answers from selected opportunity context with sources", () => {
+  const prospect = opportunities.find((item) => item.id === "nsw-womens-safety");
+  const answer = buildChatAnswer("What documents are needed and when is it due?", prospect);
+
+  assert.match(answer, /Deadline:/);
+  assert.match(answer, /Required documents:/);
+  assert.match(answer, /Source:/);
+  assert.match(answer, /Human verification required/);
+});
+
+test("buildChatAnswer can summarize similar opportunities across the database", () => {
+  const prospect = opportunities.find((item) => item.id === "ian-potter-foundation");
+  const answer = buildChatAnswer("Show similar grants", prospect, opportunities);
+
+  assert.match(answer, /Similar high-fit opportunities/);
+  assert.match(answer, /NSW Women's Safety Grants/i);
+});
