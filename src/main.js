@@ -3,11 +3,15 @@ import {
   buildChatAnswer,
   formatDate,
   marysHouseProfile,
+  normalizeImportedOpportunities,
   opportunities,
   rankedOpportunities
 } from "./lib/funderScout.js";
 
 const state = {
+  opportunities,
+  onlineStatus: "Using seeded demo data. Run npm run fetch:opportunities to load online leads.",
+  onlineGeneratedAt: "",
   selectedId: "nsw-womens-safety",
   query: "",
   type: "all",
@@ -25,7 +29,7 @@ const app = document.querySelector("#app");
 
 function getVisibleOpportunities() {
   const query = state.query.trim().toLowerCase();
-  return rankedOpportunities(opportunities).filter((item) => {
+  return rankedOpportunities(state.opportunities).filter((item) => {
     const typeMatch = state.type === "all" || item.type === state.type;
     const text = `${item.name} ${item.funder} ${item.summary} ${item.causeAreas.join(" ")}`.toLowerCase();
     return typeMatch && (!query || text.includes(query));
@@ -33,7 +37,7 @@ function getVisibleOpportunities() {
 }
 
 function selectedOpportunity() {
-  return opportunities.find((item) => item.id === state.selectedId) || opportunities[0];
+  return state.opportunities.find((item) => item.id === state.selectedId) || state.opportunities[0];
 }
 
 function render() {
@@ -64,6 +68,10 @@ function render() {
       </section>
 
       <section class="dashboard">
+        <div class="data-status">
+          <strong>Data source:</strong> ${state.onlineStatus}
+          ${state.onlineGeneratedAt ? `<span>Generated ${new Date(state.onlineGeneratedAt).toLocaleString("en-AU")}</span>` : ""}
+        </div>
         <div class="toolbar">
           <label>
             <span>Search opportunities</span>
@@ -228,9 +236,23 @@ function bindEvents() {
     const text = input.value.trim();
     if (!text) return;
     state.chat.push({ role: "user", text });
-    state.chat.push({ role: "assistant", text: buildChatAnswer(text, selectedOpportunity(), opportunities) });
+    state.chat.push({ role: "assistant", text: buildChatAnswer(text, selectedOpportunity(), state.opportunities) });
     render();
   });
 }
 
-render();
+async function loadOnlineOpportunities() {
+  try {
+    const response = await fetch("/opportunities.json", { cache: "no-store" });
+    if (!response.ok) return;
+    const payload = await response.json();
+    if (!Array.isArray(payload.opportunities) || payload.opportunities.length === 0) return;
+    state.opportunities = normalizeImportedOpportunities(payload.opportunities);
+    state.onlineStatus = `${payload.opportunities.length} online leads loaded from public source cache; seeded demo data kept as fallback.`;
+    state.onlineGeneratedAt = payload.generatedAt || "";
+  } catch {
+    state.onlineStatus = "Online cache not found. Using seeded demo data.";
+  }
+}
+
+loadOnlineOpportunities().finally(render);

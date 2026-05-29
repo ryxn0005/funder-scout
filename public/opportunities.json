@@ -1,0 +1,418 @@
+{
+  "generatedAt": "2026-05-29T04:12:41.483Z",
+  "sourceCount": 5,
+  "note": "Generated from public online funding pages. Scraped fields are leads only and require human verification against source URLs.",
+  "opportunities": [
+    {
+      "id": "nsw-touring-and-travel-fund-domestic-travel-and-international-professional-devel",
+      "name": "​​Touring and Travel Fund - ​ Domestic Travel and International Professional Development 25/26",
+      "funder": "NSW Government",
+      "type": "grant",
+      "amount": "Up to $5,000 per person",
+      "deadline": "2026-05-29",
+      "location": [
+        "Australia",
+        "NSW"
+      ],
+      "causeAreas": [
+        "domestic and family violence",
+        "women's safety"
+      ],
+      "beneficiaries": [
+        "women",
+        "children",
+        "families"
+      ],
+      "applicantTypes": [
+        "not-for-profit",
+        "registered charity"
+      ],
+      "fundingPurpose": [
+        "program delivery"
+      ],
+      "requiredDocuments": [
+        "grant guidelines",
+        "project budget"
+      ],
+      "summary": "​​Touring and Travel Fund - ​ Domestic Travel and International Professional Development 25/26",
+      "givingHistory": [],
+      "signals": [
+        "Public NSW grant listing",
+        "Online source retrieved",
+        "Human verification required"
+      ],
+      "sourceUrl": "https://www.nsw.gov.au/grants-and-funding",
+      "evidenceConfidence": "High",
+      "retrievedAt": "2026-05-29T04:12:41.119Z"
+    },
+    {
+      "id": "nsw-quick-response-fashion-grants",
+      "name": "Quick Response Fashion Grants",
+      "funder": "NSW Government",
+      "type": "grant",
+      "amount": "Up to $10,000 individual grants",
+      "deadline": "2026-05-29",
+      "location": [
+        "Australia",
+        "NSW"
+      ],
+      "causeAreas": [
+        "community services"
+      ],
+      "beneficiaries": [
+        "women",
+        "children",
+        "families"
+      ],
+      "applicantTypes": [
+        "not-for-profit",
+        "registered charity"
+      ],
+      "fundingPurpose": [
+        "program delivery"
+      ],
+      "requiredDocuments": [
+        "grant guidelines",
+        "project budget"
+      ],
+      "summary": "Quick Response Fashion Grants offer up to $10,000 for emerging designers, textile makers, and fashion businesses - prioritising First Nations, Western Sydney, and Regional NSW creatives.",
+      "givingHistory": [],
+      "signals": [
+        "Public NSW grant listing",
+        "Online source retrieved",
+        "Human verification required"
+      ],
+      "sourceUrl": "https://www.nsw.gov.au/grants-and-funding/quick-response-fashion-grants",
+      "evidenceConfidence": "High",
+      "retrievedAt": "2026-05-29T04:12:41.120Z"
+    },
+    {
+      "id": "nsw-compact-social-cohesion-and-community-resilience-grants-2026",
+      "name": "COMPACT Social Cohesion and Community Resilience Grants 2026",
+      "funder": "NSW Government",
+      "type": "grant",
+      "amount": "From $50,000 to $100,000",
+      "deadline": "2026-05-29",
+      "location": [
+        "Australia",
+        "NSW"
+      ],
+      "causeAreas": [
+        "community services"
+      ],
+      "beneficiaries": [
+        "women",
+        "children",
+        "families"
+      ],
+      "applicantTypes": [
+        "not-for-profit"
+      ],
+      "fundingPurpose": [
+        "frontline service delivery",
+        "community outreach"
+      ],
+      "requiredDocuments": [
+        "grant guidelines",
+        "project budget"
+      ],
+      "summary": "The COMPACT Social Cohesion and Community Resilience Grants supports projects responding to the Bondi terrorist attack of 14 December 2025 and supports whole-of-community recovery over the next two years.",
+      "givingHistory": [],
+      "signals": [
+        "Public NSW grant listing",
+        "Online source retrieved",
+        "Human verification required"
+      ],
+      "sourceUrl": "https://www.nsw.gov.au/grants-and-funding/compact-social-cohesion-community-resilience-grants",
+      "evidenceConfidence": "High",
+      "retrievedAt": "2026-05-29T04:12:41.120Z"
+    },
+    {
+      "id": "nsw-innovation-fund-ctg-grant-round-1",
+      "name": "Innovation Fund CtG Grant Round 1",
+      "funder": "NSW Government",
+      "type": "grant",
+      "amount": "Round 1 funding up to $12Mil to be allocated for Projects.",
+      "deadline": "2026-06-01",
+      "location": [
+        "Australia",
+        "NSW"
+      ],
+      "causeAreas": [
+        "domestic and family violence",
+        "women's safety"
+      ],
+      "beneficiaries": [
+        "children"
+      ],
+      "applicantTypes": [
+        "not-for-profit",
+        "registered charity"
+      ],
+      "fundingPurpose": [
+        "frontline service delivery",
+        "community outreach"
+      ],
+      "requiredDocuments": [
+        "grant guidelines",
+        "project budget"
+      ],
+      "summary": "The Closing the Gap (CTG) Innovation Fund is a targeted, competitive grant program established under the National Skills Agreement (NSA) Implementation Plan for Closing the Gap, agreed between the Australian Government and NSW in November 2",
+      "givingHistory": [],
+      "signals": [
+        "Public NSW grant listing",
+        "Online source retrieved",
+        "Human verification required"
+      ],
+      "sourceUrl": "https://www.nsw.gov.au/grants-and-funding/innovation-fund-ctg-grant-round-1",
+      "evidenceConfidence": "High",
+      "retrievedAt": "2026-05-29T04:12:41.121Z"
+    },
+    {
+      "id": "nsw-domestic-market-travel-support-program-australian-children-s-content-summit-",
+      "name": "Domestic Market Travel Support Program - Australian Children’s Content Summit 2026",
+      "funder": "NSW Government",
+      "type": "grant",
+      "amount": "Up to $2,000 of grant funding per application is available.",
+      "deadline": "2026-06-05",
+      "location": [
+        "Australia",
+        "NSW"
+      ],
+      "causeAreas": [
+        "domestic and family violence",
+        "women's safety"
+      ],
+      "beneficiaries": [
+        "children"
+      ],
+      "applicantTypes": [
+        "not-for-profit",
+        "registered charity"
+      ],
+      "fundingPurpose": [
+        "frontline service delivery",
+        "community outreach"
+      ],
+      "requiredDocuments": [
+        "grant guidelines",
+        "project budget"
+      ],
+      "summary": "Domestic Market Travel Support Program - Australian Children’s Content Summit 2026",
+      "givingHistory": [],
+      "signals": [
+        "Public NSW grant listing",
+        "Online source retrieved",
+        "Human verification required"
+      ],
+      "sourceUrl": "https://www.nsw.gov.au/grants-and-funding/domestic-market-travel-support-program-australian-childrens-content-summit-2026",
+      "evidenceConfidence": "High",
+      "retrievedAt": "2026-05-29T04:12:41.121Z"
+    },
+    {
+      "id": "nsw-domestic-market-travel-support-program-miff-37-south-select-programs",
+      "name": "Domestic Market Travel Support Program - MIFF 37ºSouth (select programs)",
+      "funder": "NSW Government",
+      "type": "grant",
+      "amount": "$1 to $1,500 in travel support per application",
+      "deadline": "2026-06-05",
+      "location": [
+        "Australia",
+        "NSW"
+      ],
+      "causeAreas": [
+        "domestic and family violence",
+        "women's safety"
+      ],
+      "beneficiaries": [
+        "women",
+        "children",
+        "families"
+      ],
+      "applicantTypes": [
+        "not-for-profit",
+        "registered charity"
+      ],
+      "fundingPurpose": [
+        "frontline service delivery",
+        "community outreach"
+      ],
+      "requiredDocuments": [
+        "grant guidelines",
+        "project budget"
+      ],
+      "summary": "Screen NSW will provide funding for NSW-based individuals or teams travelling to eligible screen industry markets, conventions and conferences within Australia, with the aim to attract support and finance for their projects.",
+      "givingHistory": [],
+      "signals": [
+        "Public NSW grant listing",
+        "Online source retrieved",
+        "Human verification required"
+      ],
+      "sourceUrl": "https://www.nsw.gov.au/grants-and-funding/domestic-market-travel-support-program-miff-37%c2%basouth-select-programs",
+      "evidenceConfidence": "High",
+      "retrievedAt": "2026-05-29T04:12:41.121Z"
+    },
+    {
+      "id": "nsw-strategic-opportunities-program-25-26",
+      "name": "Strategic Opportunities Program 25/26",
+      "funder": "NSW Government",
+      "type": "grant",
+      "amount": "$5,000 -$50,000",
+      "deadline": "2026-06-05",
+      "location": [
+        "Australia",
+        "NSW"
+      ],
+      "causeAreas": [
+        "community services"
+      ],
+      "beneficiaries": [
+        "women",
+        "children",
+        "families"
+      ],
+      "applicantTypes": [
+        "not-for-profit",
+        "registered charity"
+      ],
+      "fundingPurpose": [
+        "frontline service delivery",
+        "community outreach"
+      ],
+      "requiredDocuments": [
+        "grant guidelines",
+        "project budget"
+      ],
+      "summary": "The Strategic Opportunities Program supports innovative projects designed to strengthen the NSW screen and digital games industries.",
+      "givingHistory": [],
+      "signals": [
+        "Public NSW grant listing",
+        "Online source retrieved",
+        "Human verification required"
+      ],
+      "sourceUrl": "https://www.nsw.gov.au/grants-and-funding/strategic-opportunities-program-25/26",
+      "evidenceConfidence": "High",
+      "retrievedAt": "2026-05-29T04:12:41.121Z"
+    },
+    {
+      "id": "nsw-resilient-homes-program-central-west",
+      "name": "Resilient Homes Program - Central West",
+      "funder": "NSW Government",
+      "type": "grant",
+      "amount": "Up to $200,000",
+      "deadline": "2026-06-06",
+      "location": [
+        "Australia",
+        "NSW"
+      ],
+      "causeAreas": [
+        "community services"
+      ],
+      "beneficiaries": [
+        "women",
+        "children",
+        "families"
+      ],
+      "applicantTypes": [
+        "not-for-profit",
+        "registered charity"
+      ],
+      "fundingPurpose": [
+        "frontline service delivery",
+        "community outreach"
+      ],
+      "requiredDocuments": [
+        "grant guidelines",
+        "project budget"
+      ],
+      "summary": "To support eligible homeowners within the Central West LGA&#x27;s of Cabonne, Forbes, Parkes and Lachlan following the 2022 Severe Weather Flooding Event.",
+      "givingHistory": [],
+      "signals": [
+        "Public NSW grant listing",
+        "Online source retrieved",
+        "Human verification required"
+      ],
+      "sourceUrl": "https://www.nsw.gov.au/grants-and-funding/resilient-homes-program-central-west",
+      "evidenceConfidence": "High",
+      "retrievedAt": "2026-05-29T04:12:41.121Z"
+    },
+    {
+      "id": "nsw-nsw-tech-savvy-seniors-grant-program-2026-27",
+      "name": "NSW Tech Savvy Seniors Grant Program 2026/27",
+      "funder": "NSW Government",
+      "type": "grant",
+      "amount": "Receipts up to $25,000.00",
+      "deadline": "2026-06-08",
+      "location": [
+        "Australia",
+        "NSW"
+      ],
+      "causeAreas": [
+        "community services"
+      ],
+      "beneficiaries": [
+        "women",
+        "children",
+        "families"
+      ],
+      "applicantTypes": [
+        "local government"
+      ],
+      "fundingPurpose": [
+        "program delivery"
+      ],
+      "requiredDocuments": [
+        "grant guidelines",
+        "project budget"
+      ],
+      "summary": "The Tech Savvy Seniors (TSS) program provides older people in NSW with access to low-cost digital literacy training at all levels on the use of computers, tablets, smartphones, and online applications and cyber safety.",
+      "givingHistory": [],
+      "signals": [
+        "Public NSW grant listing",
+        "Online source retrieved",
+        "Human verification required"
+      ],
+      "sourceUrl": "https://www.nsw.gov.au/grants-and-funding/nsw-tech-savvy-seniors-grant-program-2026/27",
+      "evidenceConfidence": "High",
+      "retrievedAt": "2026-05-29T04:12:41.121Z"
+    },
+    {
+      "id": "philanthropy-australia-www-philanthropy-org-au",
+      "name": "Philanthropy Australia",
+      "funder": "philanthropy.org.au",
+      "type": "philanthropist",
+      "amount": "Amount not listed",
+      "deadline": "2026-12-31",
+      "location": [
+        "Australia"
+      ],
+      "causeAreas": [
+        "community services"
+      ],
+      "beneficiaries": [
+        "women",
+        "children",
+        "families"
+      ],
+      "applicantTypes": [
+        "not-for-profit",
+        "registered charity"
+      ],
+      "fundingPurpose": [
+        "program delivery"
+      ],
+      "requiredDocuments": [
+        "grant guidelines",
+        "project budget"
+      ],
+      "summary": "Strengthening giving for a more generous, just and sustainable future.",
+      "givingHistory": [],
+      "signals": [
+        "Online source retrieved"
+      ],
+      "sourceUrl": "https://www.philanthropy.org.au/",
+      "evidenceConfidence": "Medium",
+      "retrievedAt": "2026-05-29T04:12:41.483Z"
+    }
+  ]
+}

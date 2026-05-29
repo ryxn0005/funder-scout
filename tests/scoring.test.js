@@ -5,6 +5,7 @@ import {
   assessOpportunity,
   buildChatAnswer,
   marysHouseProfile,
+  normalizeImportedOpportunities,
   opportunities
 } from "../src/lib/funderScout.js";
 
@@ -69,4 +70,26 @@ test("assessOpportunity reduces score when a deadline has passed", () => {
 
   assert.equal(result.breakdown.deadline, 0);
   assert.ok(result.risks.some((risk) => risk.includes("passed")));
+});
+
+test("normalizeImportedOpportunities prepends new online records and skips duplicates", () => {
+  const imported = [
+    {
+      id: "online-new",
+      name: "Online new grant",
+      funder: "Online Funder",
+      sourceUrl: "https://online.example/grant"
+    },
+    {
+      id: "duplicate",
+      name: "Duplicate",
+      sourceUrl: opportunities[0].sourceUrl
+    }
+  ];
+
+  const normalized = normalizeImportedOpportunities(imported);
+
+  assert.equal(normalized[0].id, "online-new");
+  assert.equal(normalized[0].evidenceConfidence, "Medium");
+  assert.equal(normalized.filter((item) => item.sourceUrl === opportunities[0].sourceUrl).length, 1);
 });

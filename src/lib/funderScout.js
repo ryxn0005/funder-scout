@@ -164,6 +164,24 @@ export const opportunities = [
   }
 ];
 
+export function normalizeImportedOpportunities(imported = []) {
+  const existing = new Map(opportunities.map((item) => [item.sourceUrl.toLowerCase(), item]));
+  const normalized = [];
+
+  for (const item of imported) {
+    const key = (item.sourceUrl || item.id || item.name || "").toLowerCase();
+    if (!key || existing.has(key)) continue;
+    normalized.push({
+      ...item,
+      givingHistory: item.givingHistory || [],
+      signals: item.signals || ["Online source retrieved"],
+      evidenceConfidence: item.evidenceConfidence || "Medium"
+    });
+  }
+
+  return [...normalized, ...opportunities];
+}
+
 function countMatches(source = [], target = []) {
   const lowered = target.map((item) => item.toLowerCase());
   return source.filter((item) => lowered.some((targetItem) => targetItem.includes(item.toLowerCase()) || item.toLowerCase().includes(targetItem))).length;
