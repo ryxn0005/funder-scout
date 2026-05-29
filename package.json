@@ -8,6 +8,7 @@
     "build": "vite build",
     "preview": "vite preview --host 127.0.0.1",
     "fetch:opportunities": "node scripts/fetch-opportunities.mjs",
+    "search:opportunities": "node scripts/fetch-opportunities.mjs --real",
     "test": "node --test",
     "test:coverage": "node --test --experimental-test-coverage"
   },
