@@ -51,3 +51,22 @@ test("buildChatAnswer can summarize similar opportunities across the database", 
   assert.match(answer, /Similar high-fit opportunities/);
   assert.match(answer, /NSW Women's Safety Grants/i);
 });
+
+test("buildChatAnswer provides a concise fallback answer for broad questions", () => {
+  const prospect = opportunities.find((item) => item.id === "westpac-safer-communities");
+  const answer = buildChatAnswer("Summarise this", prospect);
+
+  assert.match(answer, /Westpac Foundation/);
+  assert.match(answer, /Human verification required/);
+});
+
+test("assessOpportunity reduces score when a deadline has passed", () => {
+  const prospect = {
+    ...opportunities[0],
+    deadline: "2026-01-01"
+  };
+  const result = assessOpportunity(prospect, marysHouseProfile);
+
+  assert.equal(result.breakdown.deadline, 0);
+  assert.ok(result.risks.some((risk) => risk.includes("passed")));
+});
